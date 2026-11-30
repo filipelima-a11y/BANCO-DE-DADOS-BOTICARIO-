@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T21:00:13.255Z",
+  "exportedAt": "2026-11-30T21:00:24.503Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 17,
@@ -8572,9 +8572,9 @@
           "title": "epocacosmeticos.com.br"
         }
       ],
-      "hits": 1,
-      "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T21:00:11.787Z",
+      "hits": 2,
+      "confidenceBoost": 0.01,
+      "updatedAt": "2026-11-30T21:00:22.844Z",
       "productCode": "48303"
     }
   ]
