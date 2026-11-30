@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T20:33:48.877Z",
+  "exportedAt": "2026-11-30T20:34:14.966Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 18,
@@ -8811,7 +8811,7 @@
       "productCode": "48315"
     },
     {
-      "id": "dino_1796070816033_swoz8",
+      "id": "dino_1796070853816_p1qal",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -9314,19 +9314,14 @@
         ]
       },
       "brand": "Boticario",
-      "product": "Lily Eau de Parfum",
-      "category": "Perfumaria",
-      "description": "Fragrância feminina apresentada em embalagem cartonada de cor bege dourada com ilustrações de lírios na base. O painel frontal exibe a volumetria de 75 ml (2.5 fl. oz) e o selo característico da linha Lily centralizado acima das flores.",
-      "sources": [
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqEtAVU_UtBKM77u3CdIyoyiN6dvq4_hUv8fBeVubqN0q0y_x7olYBD4fKHfbsmPQ0aTbsGxqA9LlPVTtnhbi-gcIZZBHfr0fMsLbX-1W7x4UrAMljAXGW_OjwwLqadDSR4LGGu2ORR1A2tVkSzaWUK8=",
-          "title": "hibrazilmarket.com"
-        }
-      ],
+      "product": "Floratta Gold Desodorante Colônia",
+      "category": "Perfumaria Feminina",
+      "description": "Embalagem retangular de papel em tom dourado/bronze com ilustrações de flores em traços brancos na parte inferior. O rótulo indica o volume de 75 ml e apresenta o logotipo clássico de O Boticário centralizado acima das informações de medida.",
+      "sources": [],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T20:33:36.033Z",
-      "productCode": "89331"
+      "updatedAt": "2026-11-30T20:34:13.807Z",
+      "productCode": "48315"
     }
   ]
 }
