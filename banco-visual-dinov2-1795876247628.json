@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T19:37:35.248Z",
+  "exportedAt": "2026-11-30T19:39:22.209Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 19,
@@ -9399,7 +9399,7 @@
       "updatedAt": "2026-11-30T19:35:15.525Z"
     },
     {
-      "id": "dino_1796067453945_jnz4i",
+      "id": "dino_1796067560348_favxl",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -9902,50 +9902,26 @@
         ]
       },
       "brand": "oui",
-      "product": "L'Amour-Esse 142 Eau de Parfum",
-      "category": "Perfumaria",
-      "description": "Trata-se do perfume feminino L'Amour-Esse 142 da marca O.U.i (oui), em sua versão Eau de Parfum de 75ml. A embalagem de papelão possui tom dourado ou champagne com ilustrações de flores brancas (remetendo à flor de laranjeira e ylang-ylang) na base, apresentando o brasão da marca e as informações de volume e concentração alcoólica (82% vol) de forma nítida.",
+      "product": "La Jonquille Eau de Parfum",
+      "category": "Perfume",
+      "description": "O produto é o La Jonquille Eau de Parfum da marca O.U.i Paris, pertencente à coleção de edição limitada Fleurs Éternelles. A embalagem de 75ml possui um acabamento em tom dourado/ocre, decorada com ilustrações detalhadas de flores de Narciso (Jonquille) na base, diferenciando-se da linha regular. É uma fragrância da família olfativa floral solar, que destaca notas de narciso, bergamota e flor de laranjeira.",
       "sources": [
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLheyhHbdI0Q-O79udj8RMeK89mGjK6H0UReLZ6FTVEGpxdakYSonndmgj2ogiBNelVEpRoYz9kSKuyBVPxSNc1v3JLxQLRgCl7djl8ZWfWKa4FX9YEQvCxBmdHbijE0s=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6E2iPqKUVrKOkXBGTvvnGNJxVCxnUSn0IcE0PVf_fUw8S3zrsnXpOW6kVjvjgn6VtZaovJFVaV4wnVG3qp01yhV3yIroesLM4rhyDZLE2",
+          "title": "ouiparis.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs4B_uSpuANQ5BaA_WDF5HHFVEgMojaE4DP-U5dDok-Pf4dkifQuFron2Rgy5nJSl82wg2cEusZJZLqlp2haZADL_BbsvEwpKkrestz5_z0tkp_kBZj3JvmSZNmsCaM90=",
+          "title": "ouiparis.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI1KKKU_-v22x9DwEToY84Q1w71veOSghbJiix6Xyo4ku6PTj1YZ58bgvKf9AAfa7_QlqFthEjShAjWLx0gNABljY8P-HkaCqDMYuGSDEnmvcLfeIZI0pmIuVhcal1ZF8e",
           "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3w2meNdCtFMfot42vtjOIDsO1XZwfT5sJ9lm_nhoYBHFHUz7g3Q57fJbWFx8gXMJ592VBVc6Tg1SvfQzLU6GMo56yrpVkBbgUKYVxT70VqDF9m_5YcRa0AL4XvS-rDiLV",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwcbF6Yn0De5k0hAT_p2AEcA7MBzg27YXzrPhWSQub-c-VxP4i9bmugv7JDc3xrw7fSGEJWYFsj-toCjjbsclzB3XZPZALAH7opMDrGAx7zBs1BLfm34ZzU11_tmMDgHw=",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFECtBr-Ekscg5ZwSBnA-7QTwqo3H5k5fXcHuk-AzBoyFiCOW7Pdc-6VSMxGjj63VYtAdSmD6ytzsWWHGSdatj9dY-Uu0U3pMqzZSFL9yrivpQHgY57c0enEW8-nceU2ubp",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSxEQUZp_x07NHkPzD5jbANCBFnVrMbEi6e-vqHKkBSOrQuT6aVIgq8zoMfzTc5lfG9e_bs0MbXouipxcuELUai9RF4MHqxkOdvbtoqrYYfjJob_ldjT1ZcYu8OVrQ_6g-",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuckBY4ZnIm5AhK8o0y3J9FexB_tMYO8GZPuJ6LpO2uAGHRsIy0sa4vVWv_Qc4Vud2PnRTUGSUAzC0q8G6_zbpMnFDhmOE3SlZYpK6dIkvSSUtdjEQwCK0KAScRar1Z_9YnSuTIQerYHXjVLwMqqTvsYgsqSTNankWQJitkSXlVl0i0_Yh1-XRUeoxlIpPxP7mfynOLJsnQDMYqXYjg5M_KgxKm7yisJeKeSMX1w==",
-          "title": "magazineluiza.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvfsfx48kHM3w35ZFmZTmkA98DCWz70zCQoC7oELo0dTZ-2CLw7ZM9uAvM6SWw3CYgJ4Z70HazIlOV76Kv4F5TEe3a7m-1rfcM36Qt1N4QJDi3O_6MLuLjGmbdTeXgDjO2ZFfqQd_BuzLhQTNEQxL-zNKf3t85Ro9c5ipYTHVrYRxH9gF0VjB5lgFOWCXg0wLqrn8ItTLucWicBltXA1Sf7CIMA7gezZhih6GSu9A=",
-          "title": "magazineluiza.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHnwU69qYaxq9uEghyc4oMCLJAJI-xkXccYFlI6T4xMUTE0qSlyDCB4PBJlbCKp8n_8MuI1OvRp0aSeW8rsvB5w9pCyMREOYxoBcAsVJwBRWL00wv5ucHNrPrK8LdwrfC65gASggi2ZbAHnmpcWrL_dF1ECuj5-xc5wWhEtGRwfVEfliRgdPP7uXugPaoR11lwcbyJMDOWO32P7zaObuo=",
-          "title": "shopee.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7R6z3CgCL8o_dWKQfvhe0uqAmU9fPqCZBjSD25bektB9mtQFazfYGm7qfixlhtnB28pB2xf6z_8h9FoxTHM8iBZofmNkYGYF7zEhjoB9MyzIMoOwhulR6zL3yeOsTg2MbHQgcOfZbyiER4ElC_JtigOuvHUkwbjcmFmSoweFAvPsbGSbKFW4xqXX_L9xmXVjjQ6dag9_kpoE=",
-          "title": "mercadolivre.com.br"
         }
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T19:37:33.936Z"
+      "updatedAt": "2026-11-30T19:39:20.339Z"
     }
   ]
 }
