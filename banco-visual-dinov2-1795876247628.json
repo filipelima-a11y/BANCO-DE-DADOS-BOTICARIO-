@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T21:03:56.253Z",
+  "exportedAt": "2026-11-30T21:04:07.784Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 19,
@@ -2071,9 +2071,10 @@
           "title": "jyacosmeticos.com"
         }
       ],
-      "hits": 4,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-11-28T14:29:46.241Z"
+      "hits": 6,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-11-30T21:04:06.709Z",
+      "productCode": "84213"
     },
     {
       "id": "dino_1795876194984_ytzbe",
@@ -2578,9 +2579,10 @@
           "title": "youtube.com"
         }
       ],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-11-28T14:29:54.984Z"
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-11-30T21:04:07.769Z",
+      "productCode": "84213"
     },
     {
       "id": "dino_1795876203193_30siv",
