@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T19:35:28.535Z",
+  "exportedAt": "2026-11-30T19:36:17.294Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 19,
@@ -9399,7 +9399,7 @@
       "updatedAt": "2026-11-30T19:35:15.525Z"
     },
     {
-      "id": "dino_1796067326815_r28ud",
+      "id": "dino_1796067375791_4vszx",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -9902,38 +9902,18 @@
         ]
       },
       "brand": "Boticario",
-      "product": "Lily Lumière Eau de Parfum",
+      "product": "Lily Eau de Parfum (Tradicional)",
       "category": "Perfumaria",
-      "description": "Fragrância feminina da linha Lily de O Boticário, apresentada em sua embalagem de 75ml. A caixa possui acabamento em tom dourado/bronze com ilustrações de flores brancas na base e traz as especificações de volume e graduação alcoólica (82% vol) na parte inferior.",
+      "description": "Recorte da embalagem de 75ml da fragrância feminina Lily Eau de Parfum, em sua versão clássica com o cartucho redesenhado (pós-2021). A caixa possui acabamento perolado em tom champanhe, apresentando ilustrações de lírios brancos na base e o brasão icônico da linha centralizado entre as flores. Na parte inferior, é visível a inscrição da marca \"O Boticário\" e as informações de volumetria (75 ml - 2.5 fl.oz).",
       "sources": [
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiNwyOSfGrJUkBRSAlkeUF57MitbyiOwU9f0fUFCwFC1yeQavvDZp72ME8M_6cCQszM_2qh_ZrixWQFO_U-AABMg3Ion2RFhdYObleBDcdjzOMrk-dPqZr3_SEqGcvad7ko14x3rthdY0Pd0AuPjncuhEXbJoLsfi8Wew=",
-          "title": "boticario.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtLXMLLVi72lpHk2NmqRLXTI4axBT2hr2Jf0H51vRsmoXy-ge59gQwAvGfA1Ru-Qn8gn1rjZa-8uIX2pIudDMGAlRY_sHmt9RnZddTbHJ87pj2Q4cuGcUAxZVvpyob-asFTJCO_4nPyyPJoYyfUmtS6tTWkGw6-0R472zWYTPrgThdzHKaZYNoMiwkSnj2u-mbBjNzLI0Awfj7zoLI3zyOufDHii7me7uN0g==",
-          "title": "mercadolivre.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz0tiFCmcc4xZnnl8xS2j0Flnjp0rlYlcDBu6YOhCRl6imcJpm-IWpNGSijt3TVMjlhqg72J2KbVB10ySi5CKQ0bFU771u_tO3R-cMEcw_cfp3qEb8KThzbs6qJg-lWiJL",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdwwOir9T3vINNllO2hpBcdt3kmhG1RAhPrnMnmoA8y-kfajzncLdm0x4xjZZjbHGOdkGN2RuV8aXTi3a8n4EYQKNZK2hkvHdkdqKyR6LaqcpVU4B2AmgursSMI5e0moBEqfXgeiL3Os47d2F_8Zct-eowiwRQ0Qwsg5peIVhZOeqlboHXS7w4p08=",
-          "title": "beautycely.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPoU6dIbg6sclT8yLf8rn8R7CX1F5t4W9Yo2ohXtGv9ZWrhfUSH4c2hSy2z51iayiqnFwY5f18SsXktT0KMGCHdYwAaXm-8b7ERKFo4jA79ShegrSs0-dCsnAMbiKGNMR8OPY8vp8WFOpl_p5zmjH1z8JH",
-          "title": "josikabeauty.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhFJGcY9u20OAOy71G9_mQ4JDITNA7nrtlOMHVAAIwu3ATxBOinyuXE_xb10pur8-q06Id-lyRM3L2kuNUc8WqNDSZyOklhYOz5YOCoV7RD7U0hqFjpWg6PY1no4JCx6-lEz7dnz28SmoMi6klOsnArfLyMLbP-0E=",
-          "title": "magazineluiza.com.br"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4srVj6tJ0z4XnD_H0Q07iNb1-Bm6QgNN3M5EKxGBVyNpNMbs8USdStnBnOUpzy9VrV9viBlO7rbVq-kVGRmU3q_72T_RNiwEka31kRdPUX8VzUAeSIDEFXN_LqiIgXsGtTa1xhfwgh6JBI954mfbpzuAjScCaFx41P6hdKbebV8xSkWSDikrPgk0k98btpxc=",
+          "title": "shopattitudefashion.com"
         }
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T19:35:26.815Z"
+      "updatedAt": "2026-11-30T19:36:15.782Z"
     }
   ]
 }
