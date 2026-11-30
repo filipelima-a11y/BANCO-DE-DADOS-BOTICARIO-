@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T21:11:31.108Z",
+  "exportedAt": "2026-11-30T21:11:55.322Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 24,
@@ -11793,7 +11793,7 @@
       "productCode": "85920"
     },
     {
-      "id": "dino_1796073089400_cyust",
+      "id": "dino_1796073113906_3effx",
       "embedding": [
         0.010805599795398893,
         0.0185087967227929,
@@ -12295,15 +12295,24 @@
           ]
         ]
       },
-      "brand": "Eudora",
-      "product": "Eudora Lyra Desodorante Colônia",
+      "brand": "Boticario",
+      "product": "Body Splash Desodorante Colônia Cuide-se Bem Doçura na Pessegura",
       "category": "Perfumaria",
-      "description": "Fragrância feminina da linha Lyra da Eudora, apresentada em um frasco de vidro transparente alongado com válvula spray dourada e líquido em tom pêssego. A embalagem externa possui cor vinho/bordô com um rótulo dourado retangular central característico da linha. O selo roxo visível com a inscrição \"doçu\" é uma etiqueta de prateleira utilizada em lojas para identificar o perfil olfativo de \"doçura\" ou \"doce\" do produto.",
-      "sources": [],
+      "description": "Body Splash de 200ml com fragrância floral frutal inspirada no pêssego. A embalagem apresenta um frasco cilíndrico alongado em tons de pêssego e vermelho, com um pequeno selo roxo característico da linha \"Doçura na Pessegura\".",
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFxd9wHpG0I0OFf-kr5JAZcCBvKju0575oyFwic5uUNqtFyEaHuWglhI5FHP7CV920XwtMedJkMoJ_rrXccV5M5Ifpq068VQlCUfCQjOUe-AG2EwuiSoV3GFAmn4-ekIBBByykqIWAaOmn6EmlgMoamRCXGfX5SKCjyj43jDzABtLzzgqRMUyoMzfftYwfq4905xFfF-1aUKexprA4be5pcayT69M096JnHQY=",
+          "title": "vestirealeza.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSmPmdR8CnCUm3tEhwv3mecVP0i9H2Me2izzi1_uSgM7Gv32nLagxjt42hypWKRfjQqzlCpArYi8UusMas5dJDW7zk2tFtwr_irRY0707X_An4QkYDUoDrC7c57sNun5G68qn9iJ79GmUuaQ==",
+          "title": "elaelecosmeticosperfumaria.com"
+        }
+      ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T21:11:29.400Z",
-      "productCode": "87453"
+      "updatedAt": "2026-11-30T21:11:53.906Z",
+      "productCode": "94307"
     }
   ]
 }
