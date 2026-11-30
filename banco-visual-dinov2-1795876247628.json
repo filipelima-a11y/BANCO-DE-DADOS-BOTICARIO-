@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T20:57:59.107Z",
+  "exportedAt": "2026-11-30T20:58:43.390Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 19,
@@ -5697,9 +5697,9 @@
           "title": "boticoeur.com"
         }
       ],
-      "hits": 4,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-11-30T20:57:46.563Z",
+      "hits": 5,
+      "confidenceBoost": 0.04,
+      "updatedAt": "2026-11-30T20:58:42.350Z",
       "productCode": "48313"
     },
     {
@@ -6209,9 +6209,9 @@
           "title": "epocacosmeticos.com.br"
         }
       ],
-      "hits": 3,
-      "confidenceBoost": 0.02,
-      "updatedAt": "2026-11-30T20:57:45.537Z",
+      "hits": 4,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-11-30T20:58:41.348Z",
       "productCode": "48303"
     },
     {
@@ -6729,9 +6729,9 @@
           "title": "mercadolivre.com.br"
         }
       ],
-      "hits": 3,
-      "confidenceBoost": 0.02,
-      "updatedAt": "2026-11-30T20:57:47.629Z",
+      "hits": 4,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-11-30T20:58:43.375Z",
       "productCode": "48303"
     },
     {
