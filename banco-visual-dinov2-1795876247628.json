@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T20:56:01.356Z",
+  "exportedAt": "2026-11-30T20:56:52.651Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 19,
@@ -9118,7 +9118,7 @@
       "productCode": "48315"
     },
     {
-      "id": "dino_1796072157208_wxgu9",
+      "id": "dino_1796072211400_4xuj9",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -9621,27 +9621,51 @@
         ]
       },
       "brand": "Boticario",
-      "product": "Lily Eau de Parfum",
+      "product": "Floratta Gold Desodorante Colônia",
       "category": "Perfumaria",
-      "description": "Fragrância feminina em embalagem de 75ml com caixa em tom champagne/dourado e ilustrações de lírios brancos na base. O rótulo indica tratar-se de um Eau de Parfum com volumetria de 2.5 fl. oz. e graduação alcoólica de 82% vol.",
+      "description": "Embalagem em tons dourados com ilustrações florais na base, característica da versão clássica da fragrância Floratta Gold. A parte inferior da caixa exibe as especificações de volume de 75 ml (2.5 fl. oz) e graduação alcoólica de 82% vol. Trata-se de um item da linha de perfumaria feminina da marca O Boticário.",
       "sources": [
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ-DmV-F2EnAKhd-yEwCGcFSYYG57IBFTpo7hB95rSikDa37_actfmIgU_pdCA3BdbRoPTA93JA0ldWbX9Ue0K3JDdKMjd6lR56kZp_w2GZbSxpp7qNIF2Ql4W_Fx8K-RbvN8=",
-          "title": "mercari.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4zv0wCCFEKeCQKrnxjIq5TkA4fqrKHhIhTn3qxEx9IBwEhsQpZaAOkiBfunUhP4BqQgyGbk0SNtWwv0m_OhrRd5CjrHw0FI_yGDFwSh-6t8yJEQFBqmH22MQOokKX0iregjDyE-Ez1oRsDLLLtHwVc5ywEw7pNBuu9xJNtmBSczzgEIW0",
+          "title": "canal5andar.com.br"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYPAvBz3p2xdywYoSxfE-WvP9VFlXichWFqa-W850ClwQdzXSsmF3Dg88-Wq96RHeLZ0d4eQM55AgggNbhnJ1lraU0leIKmFY7YOjOzsMVL9gB5HlWcH8_7KyC",
-          "title": "ebay.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8PS3UUc0m-GfIw0B9qgy6ESr2Gx9d4A6aAcq63XqhhPP-aKdP4vAmxClOhZmtyPCmIsVqs68NLYBMLrhVkWSgdOvEmpHVoqZJKeK1OVNVNlo9G7fH2h9Vnv36XW7p64HEcUOvWwqvHezmH4p6tsEmCMyEc0ZWQOCD8UZ33GyUgQ==",
+          "title": "mercadolivre.com.br"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY_lRb6kw64rxCgEfeyrlje0Knu2KjeQAWyuwYYXtYuR34FPBImrVBCRVnN9Hup_B0jZAAtJBNFWNz7vpgGa4ArIuy7CYNUlZREedyyhjC6pQA-qPGxYn6DSiT3-MUEQPWKxTiP5P2HdQl3uvKESfXIqae",
-          "title": "boticario.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9xpKtqUGrnijXelO_jGX2IoYcdYgcXetUDzWv-nKIlNj39rUGD65c-lxEYluTG6KhMMDD3LeBOTl1rEyW7dpPcoKFwra8q6fV_dXP0MZ_lj-08BBKuNAySxzwTUPLhag=",
+          "title": "boticario.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIilU2cEGhOcEd7axB42WQCvJ-xrmpBUxN8aDS_ygsNtWhUT0ZFuGyP7JfxzVYK3f07kL3p2xJnbxwC-ulno352j2btx1cWoDhsrtZlT2e-BBXDyF1EQIqjxZd01nlj9UfvFXxfvEUcgjmA28w-Np5yY8ypQg1gOoXDizq8EGlROx7BtjVASGM1yQNLcI_1MkMgk3xIfA_VJqwbXf2XbQ=",
+          "title": "shopee.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIH8hO7cmk6CUX1aRuEykBjuRH73ioFIKoZCIrYQYeCPuYvPKpb5VPYybEt3nQnY6b0zwvx4-kLwduzMpsHN2f8REgs03jXGRjK9OKkMUvQCGTDUj5ysjoJ-VRE_RM53AMuowFSs63cpKa8tnhplYacGvCtMHVJ5wxDViIzkwRUCOOaIs=",
+          "title": "boticario.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0hCy8x9j5icvnCdQVq7g_x35Zn0CH1k8GtSP8qx19awxGKzagngWHZbyMEEtl_Kl3ZRhuWB-1p_ifBbuEioD-KJDKG6Or5RiMO453VDhTIDh3wLR-o_2leGk1Sih6RtYtWkZ4KyECTXQh5PPTVESrc7Bk8Vahpf8Fz2j7LZvpVcZhwcFuOxahQ3DM7rAZDfdqdptLqA6zsCHOd3OHgNspH5PMNK6Hv_XVxHI=",
+          "title": "magazineluiza.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX4yarNDU5NAHNMUzCEvXP5H-HIVnUvrNmD6OAogC3-3nJRRpMU9-NULKXKMj80q4nBf9CU1TKUWdCk9U7WaGKTVKrZE05ii5pRBxwh0vWHDnTB_MrgC177dQxPnPtqzlKjqvwNVxti5Xgk6z1dcxfrnIf0asrIxyCBNnSFH3KmhfKgm5nPY4jiW-Xbp83lep_AwU7-oqzL3vc6Ro1P5a6p9S7niw=",
+          "title": "purebrasil.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq0Exbxlt06jkYcrrKasDzxjIg33HoXaH6VxWwa_H3V9eeTJitNxJDQihiDlq_hoFqchGKfCwoX82bZ3JwHZMbXR4OQZqCTsmBKrV5Zs1z8JVMiSCetdIM3TDSZ-5zGkw=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHljLD-ly_LFxy3SDd0-Y4tQutfthWbbHKDu_iot0AL7VHEsibfwJ1yU0fgY2iXSO8CHgSbFMk1mwT1COyQKKfP25r5c1RPNCxztgz_fsZCIc6d1Zy5cnO3qIB2WFOv15oISFg4CRTDcqAWKhuPMyP1jL9bfjRiU-1BPmV3zQ==",
+          "title": "mercadolivre.com.br"
         }
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T20:55:57.208Z",
-      "productCode": "89331"
+      "updatedAt": "2026-11-30T20:56:51.400Z",
+      "productCode": "48315"
     }
   ]
 }
