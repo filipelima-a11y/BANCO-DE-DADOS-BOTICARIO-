@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T20:34:14.966Z",
+  "exportedAt": "2026-11-30T20:37:25.251Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 18,
@@ -5697,9 +5697,9 @@
           "title": "boticoeur.com"
         }
       ],
-      "hits": 3,
-      "confidenceBoost": 0.02,
-      "updatedAt": "2026-11-30T20:32:15.591Z",
+      "hits": 4,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-11-30T20:37:22.109Z",
       "productCode": "48313"
     },
     {
@@ -6209,9 +6209,9 @@
           "title": "epocacosmeticos.com.br"
         }
       ],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-11-30T20:32:00.580Z",
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-11-30T20:37:21.075Z",
       "productCode": "48303"
     },
     {
@@ -6729,9 +6729,9 @@
           "title": "mercadolivre.com.br"
         }
       ],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-11-30T20:32:33.486Z",
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-11-30T20:37:23.151Z",
       "productCode": "48303"
     },
     {
@@ -7257,9 +7257,9 @@
           "title": "purebrasil.com"
         }
       ],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-11-30T20:32:43.627Z",
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-11-30T20:37:24.190Z",
       "productCode": "55659"
     },
     {
@@ -8805,9 +8805,9 @@
       "category": "Perfumaria",
       "description": "O recorte mostra a embalagem de papelão da fragrância feminina Floratta Gold, caracterizada pela cor marrom escuro com detalhes de ilustrações florais na base. O nome da linha \"Floratta\" aparece em fonte cursiva acima da variante \"GOLD\", ambos em destaque no centro da caixa.",
       "sources": [],
-      "hits": 1,
-      "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T20:32:58.935Z",
+      "hits": 2,
+      "confidenceBoost": 0.01,
+      "updatedAt": "2026-11-30T20:37:25.240Z",
       "productCode": "48315"
     },
     {
