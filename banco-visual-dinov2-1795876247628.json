@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-30T20:26:26.940Z",
+  "exportedAt": "2026-11-30T20:28:23.689Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "repository": "filipelima-a11y/BANCO-DE-DADOS-BOTICARIO-@main:banco-visual-dinov2-1795876247628.json",
   "count": 18,
@@ -8819,7 +8819,7 @@
       "productCode": "48315"
     },
     {
-      "id": "dino_1796070385261_syrlu",
+      "id": "dino_1796070501943_3ucab",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -9322,43 +9322,19 @@
         ]
       },
       "brand": "Boticario",
-      "product": "Lily Eau de Parfum",
+      "product": "Floratta Gold Desodorante Colônia",
       "category": "Perfumaria",
-      "description": "Fragrância feminina premium da linha Lily de O Boticário, em embalagem Eau de Parfum de 75ml. O cartucho apresenta um tom bege acetinado com ilustrações delicadas de lírios na base e as especificações de volume (75 ml - 2.5 fl. oz) visíveis no rodapé.",
+      "description": "Fragrância feminina em embalagem de 75ml com caixa de tom dourado/bege, apresentando ilustrações florais em traços claros na base. O rótulo frontal exibe a volumetria de 75 ml (2.5 fl. oz) e a graduação alcoólica de 82% vol, características da linha Floratta de O Boticário.",
       "sources": [
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG98bZ1L2tMIPxEBkRhitxICn7OftnsxWHAbr08WR2LyV8sUxbwpwdkRGX7Xq3z3YqjndbScafVR8uMm99zee4CQNWMR7_83pZWixbg1Mx90MVtacE4pCQX0-kcuDgEh3RSlS-ogLqo44ZDO6SOe4GG1D8Io0Jc8y71sFoXwx365Zq_uuMczg==",
-          "title": "mercadolivre.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNHvL14DWJ_GGh-XZhtPIk4RxY7DLkzyMvnJEyJnUq4kuEQ3xRJtfCOJ2HZf1npV_yrxLt-TYG5fn-tnKP1SyuchNKn-iFwYerIe-SwSN3y3Y4Fa8o2HoAU5rFhBJO0v5PvCb_wQhgctgGh8qh",
-          "title": "oboticario.pt"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-GlFKqUTsXCLwA9PT3RP2fjqaTQhR-tXSkRlojRm6q2rIxp-ZGoiBElOipOlMRTjuJBxbPsvEFDF_Fymm1234QZmhnmDzuUsQiwnCVKGsMQd4_3zo-BwfZS21YaIisHfb",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBiNfwPAY4sXwncLBACz-ZtRtouNZM3G8wza8XtDnAm3pS8kNpvqQbWtQ6YYSK5QQcapve9cw6OSXr27bIeEKc4FwvBJ0XZV_EorSUPlAW2yH8NttTIk8fNAQ-pf4yIIu-",
-          "title": "youtube.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3uaI1Lhu1ogxSFTI6Sqc0Ga1WpTIAigjeRPREndS5LWWz16w1L2lvjZ9hy4ALlsfOT0Np6L8Vg79l44grb5fR5ok3SjifsPXvBFA0qbz_QSot4L3pndJkoa-1aJfQQbLI5_w1hlfS1x65fVHneJyUGTjhxSMfKelBhoOjecae_NO_3gwKMzqW0GGB63Fqo39fpyyvozOpKL2Z01wbBwlsCRc=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETIknYuUUJGYdoFsjtyO5Hak4fbqHVwUiXU1fxWlKab72JCz8CMKTx1nkluJfxJC--dcELNqbIPOzKPnlyRlaG0VE7gzF4NyA-aTAnISHbyK2fjXsaqsEKSjMUtquBdMeVI7hfApi--CtDuVqM9XAjj16lA90iiuJ2tz9YotlEyEOxGetQ6ebuLnLOo8nPbDZp2qauRUkDnm2rV1c88vcSeV565h8=",
           "title": "purebrasil.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWYTDikD9y2N_G9RXogfwnfQxo5oSKmsjcEO3eLfwS68453oNfUxnxyMKr_dWh-sc-TWVHkoHh24c37VuYhVdUAyrB-VRGqCisRHviOo_-Xc03jYgWsrZt0pPWZRjjHVH21Gm855vHmJ0U1O2e-AbRVKvzi44AmwanjIdmsa1YuGlYfJgqzMFhJ6kiJAxq5Rd-gVnwxtvuQo8f",
-          "title": "gencbeauty.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVCJqtEaAni7pi4IDjh6dMH-z_zGkWWnOswJVqS9dCaB9eLeoTgKwmpWLKgHm4qAldFN8KYlX8Tcm7o0e2g3qteY6hVdQ-hw8wTRyNwW39u5BUyK_adReAcESI1cklwKs=",
-          "title": "youtube.com"
         }
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-11-30T20:26:25.261Z",
-      "productCode": "77524"
+      "updatedAt": "2026-11-30T20:28:21.934Z",
+      "productCode": "48315"
     }
   ]
 }
