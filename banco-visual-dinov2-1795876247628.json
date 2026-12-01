@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:13:22.762Z",
+  "updatedAt": "2026-12-01T17:13:25.109Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 16,
   "entries": [
@@ -6443,9 +6443,9 @@
           "title": "mybrazil.co.uk"
         }
       ],
-      "hits": 1,
-      "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:12:13.646Z",
+      "hits": 2,
+      "confidenceBoost": 0.01,
+      "updatedAt": "2026-12-01T17:13:23.774Z",
       "productCode": "49973"
     },
     {
