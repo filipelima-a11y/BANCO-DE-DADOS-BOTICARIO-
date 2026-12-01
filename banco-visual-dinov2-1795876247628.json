@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:04:49.555Z",
+  "updatedAt": "2026-12-01T17:05:54.752Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 18,
   "entries": [
@@ -6997,7 +6997,7 @@
       "productCode": "48303"
     },
     {
-      "id": "dino_1796144679220_1jf9d",
+      "id": "dino_1796144753251_vu8g8",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -7411,42 +7411,42 @@
         0.034722222222222224
       ],
       "brand": "Boticario",
-      "product": "Lily Lumiére Eau de Parfum",
+      "product": "Floratta Red Desodorante Colônia",
       "category": "Perfumaria",
-      "description": "Fragrância feminina da linha Lily, de O Boticário, em embalagem de 75ml. A caixa apresenta acabamento dourado/bronze com ilustrações de flores (lírios) na base e o logotipo da marca centralizado na parte inferior.",
+      "description": "O produto é uma colônia feminina de 75 ml pertencente à linha Floratta, identificada pelo código 48303 informado. A embalagem apresenta um acabamento metálico com ilustrações florais de macieiras em tons claros na parte inferior e contém a descrição volumétrica \"75 ml - 2.5 fl. oz - 82% vol\".",
       "sources": [
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTcvHM883QsHYi-Tw7ooalh9-8IzSJnld5YvzLUQt03ik5G-wviY-B-c-ThNNRMCCIC6PXO6N0iNsumsqACdsqdlwmTi5iu8QUmv7UqMFp9Jt40_hE1C6BerOO66XUb2-7nXkWX6hVQ11S3lWZk2Mu2ZBN7gDmTKUDrWThb97asxfXCJnxieOBTaxhZMwDsWs3EKdVzTCWw53iq6meAIQplnnp9hwP0w==",
-          "title": "canal5andar.com.br"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE33bwhNO84d6bNbLXutWszY9DplfCJp5PsAFSKospilbcHZBX7_DPqG_hqRd3O_2j0Bw9VcTdwT5BSs3dgEd-RWk2dw0dvAG6ZQYN9dQaX-cXLxsHiWAbgAJ15KT0CSsbJRKpjiPXWyiW6Vgndr33z9aDdFkk=",
+          "title": "brendabrandao.beauty"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2e1JUBuJM432vD6g3q3vbyZPJsDmSqj0NM5enYuonyX7j2iAgQaE0uCS1MNHNfgZGlT89WKBquyAPUWLhV2MsYWNATg3ew-_GqHd8pl0281PxlnYwRq6FkFFpkmOFirXAR4P8OG0UBUKwcxKiLzRc0-HerLIWRVrvMCZ6H800pyq6wy4nL-DPNeiD41yer68NTFi-SfJhcakJa1s-NA1k5eMKw7CeKEDKr_zFqCvj",
-          "title": "shopee.com.br"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiyY0al6RPgOR6uoWHxb_dctJEvLxmpZM5hKNRus_LjMq8Vt7Xi036xqdVmCEc1CMbFKussAbdt4LICVnAizTNquKididlEfDe80zSmuwjErerVZLbuqQhe_jlRkuEvV1DHxZlePLaEuvP7w27Yf1C_XuxBvVmFPgeggl0y3VYeTfPnhjZnOE7",
+          "title": "loam.com.br"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrF7VQMKgSB1B04NwZDxoQdL817a0hdtkdVeHgF9DIS0JDRUGupepxyrDhyxGcNpMQ0laD_-gvxl0Brypvjhh69nm1epU1E9lxGvmJAuD2xVfKOtSz-cq3TLzIZ6DTtvlHLwQA3sNWHXA6iPOeM64vjzc1DQ3tW_-OguAnnHfEZS_43-87q_mAaRM=",
-          "title": "beautycely.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJlytx6heFhVX4sKUdYlQRbwNtVVYfHfzBLaQNeLRdKLfR12vLyZanQei4cUZvpaeY8qz9YkRgutB3Ed0F3IfWf1BqKYlmy_SKU1Xx1u7dKaY7xa7mLBSCXPvY782obUVVYGX0tNaVQj2VjjQlWB_kXm45Bb8cNyj4avBgoGuQgK8vA9rCcQBmNA==",
+          "title": "loam.com.br"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWfJy1awk4-ihUQExc7WQ-Y-o70gsbsycc-2VwYRckZWpKyjQi_2ba7OxgWgNym3LKxQD31iUB9oNMpRIA6UlcFrXx93UmnUeEV6G-RrUaooyZ9gIGg7iVeL_I3Rpyd8VmpoYxDc8b8l5lhJggWn_T_npu",
-          "title": "josikabeauty.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ_Iuda_BdZoNEVqLOXg0i62-9wVGXDnTq7ZxE_TukG8LGfxlJ-6kBGGMJWOqZg6eYqHkh9EoJUeMnnjreWBlXSWd_H23SzQlpyuV-Pd0dR_CLE13C8XieoTZVV519LydZWspWpC3crSdcF4vVICxRGbW_ttjl8RX6kxDeTf78ZG0CPbFKr3o709zU",
+          "title": "florescerperfumes.com.br"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgSAg1Gbs29_sdebtptIIOjww8F4xwgmKXzf_-Bu7d35x2GVFRpwhArGHQIzwMzTYZjGrBPs1b4YzlEdpWIXxRj1jevfVMmDd57btaMStXBqU0lpo8jscSi28Gz_aAqwRCoB8d7rO8koDemjEbplfDZCk7cux66Su7PqyznbBaZrecLQJMG_2vdZI0dnhHJ4e6dExg5hKSHZ9LtBlbpB66h5gFQDNCQsgparDffjQ5SIKahSLimHgsB4cM",
-          "title": "belezanaweb.com.br"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFisEn5NsfsiRQJ0ui-wpVaG2b5_EhNpaOjMsGhvW2WZJSdALTBFtDkLBGwnkcIhUeyqmOkdAS0GMjDGhDITm7KE0ntdskSNroiROM-wjjVOgxKmaf9bNnzRIDOkHNMA29M7aJNuQXY5OwT8kwIRhz0NqWfsQ==",
+          "title": "brendabrandao.beauty"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh-LxBoJrBAxtI7tr6sNX6ILREvYe7WIS7QD_L_W9Ma62038HnRkRBrP8EtkvDVAhVWtSkn4XOUBepU3Xk8x-tfzZm0wWI-xd3MoEIn_IrwUJSyr3C5cQCbwFN2rZMnL9xOY4sbEBwI39R1BsxVFT4mzE9ANGDqYlF8h4Pshvi8PRoFm58LT3kt6SY6W62pzJDZxa3cXVgH-7twsayLnhvlA==",
-          "title": "purebrasil.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwI3Ns7xW3zm1x1Byx5C_M3OHikIVVid4yhXLJZ6DXpEnUv0Se_VMl3OmfVDw2ef6VSzk64SJz8IoroF6ygvpQj4xZV9HiRahuqSlmHubqVIu1L_2FY5oOg_Saj-HxvP6zOFxL8n6fv31IvfNc737b4EPjvpWQLOIqmbrf7qVUXQlPM6mYjw8SpeUuo9a37N2cLEIo-w6A1KwIyOonEECNvw==",
+          "title": "mercadolivre.com.br"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9yDboJr_QJ0Mkur2Hk5CJxVIFsJeP0KI0H50rynJv3ZNOlK1lWFBTO3UiwfCtYSvShMvuUrcReYWV7gm2jfkbQ3T4hPNPpt90ann1engAMUZL1vAnnM2fb5lMbdj0Gu4=",
-          "title": "oboticario.pt"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWwyJY5PE2_Zf3eZwaisSCj0SOc3UheLJQaM5jDKSNr3wf1tTBR7L7CduyoWYgrJWSc4knq0nJYIsAY2wuS6elm7uqQoe9umXcYjIWWxa738MXvMuq4dYtxHnqFbSPK08RC_NmhPIrgPObcV2f00H2fSQVjOxCVGQNP2Od3vo3GAT00smGxqvI3IQZty02wo9beh5dKgHifXHhMafcZkvt",
+          "title": "mercadolivre.com.br"
         }
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:04:39.220Z"
+      "updatedAt": "2026-12-01T17:05:53.251Z"
     }
   ]
 }
