@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:48:34.130Z",
+  "updatedAt": "2026-12-01T16:48:36.974Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 16,
   "entries": [
@@ -3134,9 +3134,9 @@
           "title": "purebrasil.com"
         }
       ],
-      "hits": 3,
-      "confidenceBoost": 0.02,
-      "updatedAt": "2026-12-01T16:48:31.699Z",
+      "hits": 4,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-01T16:48:34.806Z",
       "productCode": "55659"
     },
     {
