@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:03:52.733Z",
+  "updatedAt": "2026-12-01T17:04:10.160Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 15,
   "entries": [
@@ -5238,9 +5238,10 @@
           "title": "purebrasil.com"
         }
       ],
-      "hits": 1,
-      "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:02:28.466Z"
+      "hits": 2,
+      "confidenceBoost": 0.01,
+      "updatedAt": "2026-12-01T17:04:07.067Z",
+      "productCode": "49973"
     },
     {
       "id": "dino_1796144572935_yy3o7",
@@ -5668,7 +5669,8 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:02:52.935Z"
+      "updatedAt": "2026-12-01T17:04:07.070Z",
+      "productCode": "49973"
     },
     {
       "id": "dino_1796144631176_k1esd",
