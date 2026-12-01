@@ -1,7 +1,7 @@
 {
   "version": 2,
   "model": "dinov2-vits14-onnx-v1",
-  "exportedAt": "2026-12-01T20:43:39.340Z",
+  "exportedAt": "2026-12-01T20:43:47.139Z",
   "total": 16,
   "excelCount": 1479,
   "excelMeta": {
@@ -434,9 +434,9 @@
           "title": "shopee.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.605Z",
+      "updatedAt": "2026-12-01T20:43:45.319Z",
       "productCode": "82688"
     },
     {
@@ -850,9 +850,9 @@
           "title": "belezanaweb.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.612Z",
+      "updatedAt": "2026-12-01T20:43:45.323Z",
       "productCode": "84214"
     },
     {
@@ -1262,9 +1262,9 @@
           "title": "youtube.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.619Z",
+      "updatedAt": "2026-12-01T20:43:45.326Z",
       "productCode": "84213"
     },
     {
@@ -1686,9 +1686,9 @@
           "title": "oboticario.com.co"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.625Z",
+      "updatedAt": "2026-12-01T20:43:45.329Z",
       "productCode": "82689"
     },
     {
@@ -2110,9 +2110,9 @@
           "title": "paradea.it"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.633Z",
+      "updatedAt": "2026-12-01T20:43:45.332Z",
       "productCode": "85054"
     },
     {
@@ -2542,9 +2542,9 @@
           "title": "boticoeur.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.639Z",
+      "updatedAt": "2026-12-01T20:43:45.335Z",
       "productCode": "48313"
     },
     {
@@ -2710,9 +2710,9 @@
           "title": "epocacosmeticos.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.646Z",
+      "updatedAt": "2026-12-01T20:43:45.340Z",
       "productCode": "48303"
     },
     {
@@ -3142,9 +3142,9 @@
           "title": "purebrasil.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.654Z",
+      "updatedAt": "2026-12-01T20:43:45.344Z",
       "productCode": "55659"
     },
     {
@@ -3574,9 +3574,9 @@
           "title": "boticario.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.660Z"
+      "updatedAt": "2026-12-01T20:43:45.347Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -3993,9 +3993,9 @@
           "title": "youtube.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.668Z",
+      "updatedAt": "2026-12-01T20:43:45.351Z",
       "productCode": "48315"
     },
     {
@@ -4397,9 +4397,9 @@
           "title": "shopee.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.674Z",
+      "updatedAt": "2026-12-01T20:43:45.356Z",
       "productCode": "89331"
     },
     {
@@ -4796,9 +4796,9 @@
       "category": "Perfumaria",
       "description": "Frasco cilíndrico de 200ml com líquido rosado e válvula spray dourada, pertencente à linha Cuide-se Bem de O Boticário. A embalagem apresenta o nome da fragrância \"Deleite\" em uma etiqueta rosa, acompanhado da ilustração de uma vaca e o termo \"Delight\" logo abaixo.",
       "sources": [],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.681Z",
+      "updatedAt": "2026-12-01T20:43:45.362Z",
       "productCode": "50881"
     },
     {
@@ -5204,9 +5204,9 @@
           "title": "purebrasil.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.688Z",
+      "updatedAt": "2026-12-01T20:43:45.367Z",
       "productCode": "51147"
     },
     {
@@ -5656,9 +5656,9 @@
           "title": "belezanaweb.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.695Z",
+      "updatedAt": "2026-12-01T20:43:45.372Z",
       "productCode": "86116"
     },
     {
@@ -6064,9 +6064,9 @@
           "title": "elaelecosmeticosperfumaria.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.702Z",
+      "updatedAt": "2026-12-01T20:43:45.379Z",
       "productCode": "94307"
     },
     {
@@ -6492,9 +6492,9 @@
           "title": "boticario.com.br"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:43:37.709Z",
+      "updatedAt": "2026-12-01T20:43:45.385Z",
       "productCode": "94308"
     }
   ],
