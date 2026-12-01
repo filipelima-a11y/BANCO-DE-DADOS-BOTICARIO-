@@ -1,7 +1,7 @@
 {
   "version": 2,
   "model": "dinov2-vits14-onnx-v1",
-  "exportedAt": "2026-12-01T20:44:13.244Z",
+  "exportedAt": "2026-12-01T20:44:56.825Z",
   "total": 16,
   "excelCount": 0,
   "excelMeta": {
@@ -434,9 +434,9 @@
           "title": "shopee.com.br"
         }
       ],
-      "hits": 3,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.083Z",
+      "updatedAt": "2026-12-01T20:44:55.599Z",
       "productCode": "82688"
     },
     {
@@ -852,7 +852,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.065Z",
+      "updatedAt": "2026-12-01T20:44:55.601Z",
       "productCode": "84214"
     },
     {
@@ -1262,9 +1262,9 @@
           "title": "youtube.com"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.071Z",
+      "updatedAt": "2026-12-01T20:44:55.603Z",
       "productCode": "84213"
     },
     {
@@ -1686,9 +1686,9 @@
           "title": "oboticario.com.co"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.076Z",
+      "updatedAt": "2026-12-01T20:44:55.605Z",
       "productCode": "82689"
     },
     {
@@ -2110,9 +2110,9 @@
           "title": "paradea.it"
         }
       ],
-      "hits": 2,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.088Z",
+      "updatedAt": "2026-12-01T20:44:55.609Z",
       "productCode": "85054"
     },
     {
@@ -2544,7 +2544,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.091Z",
+      "updatedAt": "2026-12-01T20:44:55.612Z",
       "productCode": "48313"
     },
     {
@@ -2710,9 +2710,9 @@
           "title": "epocacosmeticos.com.br"
         }
       ],
-      "hits": 4,
+      "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.115Z",
+      "updatedAt": "2026-12-01T20:44:55.616Z",
       "productCode": "48303"
     },
     {
@@ -3144,7 +3144,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.102Z",
+      "updatedAt": "2026-12-01T20:44:55.619Z",
       "productCode": "55659"
     },
     {
@@ -3576,7 +3576,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.106Z"
+      "updatedAt": "2026-12-01T20:44:55.623Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -3995,7 +3995,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.120Z",
+      "updatedAt": "2026-12-01T20:44:55.629Z",
       "productCode": "48315"
     },
     {
@@ -4399,7 +4399,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.125Z",
+      "updatedAt": "2026-12-01T20:44:55.634Z",
       "productCode": "89331"
     },
     {
@@ -4798,7 +4798,7 @@
       "sources": [],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.130Z",
+      "updatedAt": "2026-12-01T20:44:55.640Z",
       "productCode": "50881"
     },
     {
@@ -5206,7 +5206,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.136Z",
+      "updatedAt": "2026-12-01T20:44:55.647Z",
       "productCode": "51147"
     },
     {
@@ -5658,7 +5658,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.142Z",
+      "updatedAt": "2026-12-01T20:44:55.654Z",
       "productCode": "86116"
     },
     {
@@ -6066,7 +6066,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.148Z",
+      "updatedAt": "2026-12-01T20:44:55.662Z",
       "productCode": "94307"
     },
     {
@@ -6494,7 +6494,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:44:12.154Z",
+      "updatedAt": "2026-12-01T20:44:55.668Z",
       "productCode": "94308"
     }
   ],
