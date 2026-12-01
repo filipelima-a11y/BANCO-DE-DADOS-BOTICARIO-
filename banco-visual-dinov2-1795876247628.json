@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-01T18:02:00.927Z",
+  "updatedAt": "2026-12-01T18:02:04.359Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 16,
   "excelCount": 1990,
   "excelMeta": {
-    "fileName": "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx",
+    "fileName": "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx",
     "files": [
       "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx",
       "MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx",
       "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx",
-      "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx"
+      "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx",
+      "MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx, MaterialLinhaSeparacao_766cb216-0562-48e5-8360-677e03281713.xlsx, MaterialLinhaSeparacao_29c824b7-88ac-416f-a3d7-165f0a54f725.xlsx"
     ],
     "sheetName": "MaterialLinhaSeparacao_29c824b7",
     "count": 1990,
