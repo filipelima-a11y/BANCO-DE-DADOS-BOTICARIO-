@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:00:28.090Z",
+  "updatedAt": "2026-12-01T17:01:13.917Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 15,
   "entries": [
@@ -5655,7 +5655,7 @@
       "productCode": "94308"
     },
     {
-      "id": "dino_1796144424785_tcbyv",
+      "id": "dino_1796144472721_adjvb",
       "embedding": [
         -0.02301667498266291,
         -0.004647623695745256,
@@ -6069,30 +6069,13 @@
         0.034722222222222224
       ],
       "brand": "Boticario",
-      "product": "Lily Lumière Eau de Parfum",
-      "category": "Perfume",
-      "description": "Fragrância feminina premium da linha Lily de O Boticário, caracterizada por sua embalagem cartonada em tom dourado com flores ilustradas no rodapé. O produto é um Eau de Parfum de 75ml que combina a assinatura de lírios da linha com notas de flor de laranjeira e baunilha.",
-      "sources": [
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERr35hp83tQHHKj0lko1ZFK4WkfOHbRY1zbeZW4WGQn7gU7M0gtFDS4PrNbLcTMZ68nmm3MEmarJWJMU2NabVGw2S0HI_DsNq8Reco_6VCgfWPiXEN_c8rs3Vpnp0PFbSPJZp9WDQsivwTEeIdtDRbChmafDQ3BsimHRo=",
-          "title": "tbmc.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYdKzE-Pf-MdQ05QuK76jBeaPhA0EYlJekv23TnGDIy8TLmcweyZ6DH2KUm6OICK5ByTPgXqkMG2LnWOxJjOinaGWj3htW-tfiOH8khTQ4DvO3zsm_m3dlG6i5Q0rYxlPHwGsM0orH4IEkla374u64vowQSrM31_G3n0M=",
-          "title": "tbmc.com.br"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjZbLodiP6bWmnPGNcv_jLblyE-K11JDfsupE8RyJcZnuGjEx04dD8tzVmTg8WiE-nmFuwjQX17NxcIepbCeU7NqRbRTdAGHF1y3St5-CvXvT84ctQgVT47vLDNRzdS_F5fH1dj1DXKBzQx6KqoNClelJ8-JMubFKM1mh9FS_BdM987BzK",
-          "title": "beautycely.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU37xl_tvG6bNjT5S3PADx421ForYiK8AlpZ4YxhNnUQ6HH7yO6dUNVgTD8zM9tM9pEhi7b05fONKSCYkExpLeqKDjLImRcKyS8uvSYuTb7fbdoCl1Bot3TPeGk7kjhiG_dNVOmNOInQBPM1-T5O2LBXxM7RNmz6gH",
-          "title": "espacobelezadiaria.com"
-        }
-      ],
+      "product": "Floratta Gold Desodorante Colônia",
+      "category": "Perfumaria",
+      "description": "Embalagem dourada em tom bronze com ilustrações de flores em estilo line-art na cor creme na base da caixa. Apresenta o logotipo clássico de O Boticário centralizado acima das flores e informações de volumetria de 75ml na parte inferior.",
+      "sources": [],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:00:24.785Z"
+      "updatedAt": "2026-12-01T17:01:12.721Z"
     }
   ]
 }
