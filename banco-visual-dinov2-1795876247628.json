@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:51:53.323Z",
+  "updatedAt": "2026-12-01T16:51:56.360Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 15,
   "entries": [
@@ -3134,9 +3134,9 @@
           "title": "boticario.com.br"
         }
       ],
-      "hits": 4,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-01T16:49:18.454Z",
+      "hits": 6,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-01T16:51:56.355Z",
       "productCode": "48315"
     },
     {
@@ -3958,9 +3958,9 @@
           "title": "shopee.com.br"
         }
       ],
-      "hits": 3,
-      "confidenceBoost": 0.02,
-      "updatedAt": "2026-12-01T16:48:33.754Z",
+      "hits": 4,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-01T16:51:55.343Z",
       "productCode": "77989"
     },
     {
