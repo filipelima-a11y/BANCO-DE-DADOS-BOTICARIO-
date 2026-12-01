@@ -1,14 +1,14 @@
 {
   "version": 2,
   "model": "dinov2-vits14-onnx-v1",
-  "exportedAt": "2026-12-01T20:33:08.716Z",
+  "exportedAt": "2026-12-01T20:33:11.502Z",
   "total": 16,
   "excelCount": 0,
   "excelMeta": {
     "fileName": "",
     "sheetName": "",
     "count": 0,
-    "updatedAt": "2026-12-01T20:33:08.716Z"
+    "updatedAt": "2026-12-01T20:33:11.502Z"
   },
   "entries": [
     {
