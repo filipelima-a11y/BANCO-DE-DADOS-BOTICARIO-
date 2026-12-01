@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:59:30.029Z",
+  "updatedAt": "2026-12-01T16:59:32.770Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 15,
   "entries": [
@@ -3134,9 +3134,9 @@
           "title": "boticario.com.br"
         }
       ],
-      "hits": 14,
+      "hits": 15,
       "confidenceBoost": 0.08,
-      "updatedAt": "2026-12-01T16:59:27.978Z",
+      "updatedAt": "2026-12-01T16:59:31.061Z",
       "productCode": "48315"
     },
     {
