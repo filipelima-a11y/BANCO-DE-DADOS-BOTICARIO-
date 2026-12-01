@@ -1,7 +1,7 @@
 {
   "version": 2,
   "model": "dinov2-vits14-onnx-v1",
-  "exportedAt": "2026-12-01T20:45:18.795Z",
+  "exportedAt": "2026-12-01T20:45:19.193Z",
   "total": 16,
   "excelCount": 0,
   "excelMeta": {
@@ -436,7 +436,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.543Z",
+      "updatedAt": "2026-12-01T20:45:17.646Z",
       "productCode": "82688"
     },
     {
@@ -852,7 +852,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.546Z",
+      "updatedAt": "2026-12-01T20:45:17.648Z",
       "productCode": "84214"
     },
     {
@@ -1264,7 +1264,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.548Z",
+      "updatedAt": "2026-12-01T20:45:17.650Z",
       "productCode": "84213"
     },
     {
@@ -1688,7 +1688,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.552Z",
+      "updatedAt": "2026-12-01T20:45:17.654Z",
       "productCode": "82689"
     },
     {
@@ -2112,7 +2112,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.555Z",
+      "updatedAt": "2026-12-01T20:45:17.657Z",
       "productCode": "85054"
     },
     {
@@ -2544,7 +2544,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.558Z",
+      "updatedAt": "2026-12-01T20:45:17.660Z",
       "productCode": "48313"
     },
     {
@@ -2712,7 +2712,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.562Z",
+      "updatedAt": "2026-12-01T20:45:17.663Z",
       "productCode": "48303"
     },
     {
@@ -3144,7 +3144,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.566Z",
+      "updatedAt": "2026-12-01T20:45:17.667Z",
       "productCode": "55659"
     },
     {
@@ -3576,7 +3576,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.572Z"
+      "updatedAt": "2026-12-01T20:45:17.673Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -3995,7 +3995,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.576Z",
+      "updatedAt": "2026-12-01T20:45:17.677Z",
       "productCode": "48315"
     },
     {
@@ -4399,7 +4399,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.581Z",
+      "updatedAt": "2026-12-01T20:45:17.681Z",
       "productCode": "89331"
     },
     {
@@ -4798,7 +4798,7 @@
       "sources": [],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.587Z",
+      "updatedAt": "2026-12-01T20:45:17.686Z",
       "productCode": "50881"
     },
     {
@@ -5206,7 +5206,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.592Z",
+      "updatedAt": "2026-12-01T20:45:17.693Z",
       "productCode": "51147"
     },
     {
@@ -5658,7 +5658,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.597Z",
+      "updatedAt": "2026-12-01T20:45:17.698Z",
       "productCode": "86116"
     },
     {
@@ -6066,7 +6066,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.604Z",
+      "updatedAt": "2026-12-01T20:45:17.704Z",
       "productCode": "94307"
     },
     {
@@ -6494,7 +6494,7 @@
       ],
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T20:45:17.611Z",
+      "updatedAt": "2026-12-01T20:45:17.711Z",
       "productCode": "94308"
     }
   ],
