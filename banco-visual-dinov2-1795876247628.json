@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:11:57.019Z",
+  "updatedAt": "2026-12-01T17:12:00.106Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 14,
   "entries": [
@@ -4634,9 +4634,9 @@
           "title": "youtube.com"
         }
       ],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-12-01T17:04:16.535Z",
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-12-01T17:11:58.049Z",
       "productCode": "55659"
     },
     {
