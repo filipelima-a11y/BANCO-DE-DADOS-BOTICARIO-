@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:12:46.686Z",
+  "updatedAt": "2026-12-01T17:13:19.724Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 16,
   "entries": [
@@ -4651,9 +4651,9 @@
           "title": "magazineluiza.com.br"
         }
       ],
-      "hits": 3,
-      "confidenceBoost": 0.02,
-      "updatedAt": "2026-12-01T17:11:57.016Z",
+      "hits": 4,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-01T17:13:19.721Z",
       "productCode": "49973"
     },
     {
@@ -5112,10 +5112,10 @@
           "title": "lojashampoo.pt"
         }
       ],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-12-01T17:11:55.999Z",
-      "productCode": "48303"
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-12-01T17:13:18.698Z",
+      "productCode": "48635"
     },
     {
       "id": "dino_1796144663971_zjay8",
@@ -6880,9 +6880,10 @@
           "title": "mercadolivre.com.br"
         }
       ],
-      "hits": 1,
-      "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:12:45.291Z"
+      "hits": 2,
+      "confidenceBoost": 0.01,
+      "updatedAt": "2026-12-01T17:13:17.689Z",
+      "productCode": "49973"
     }
   ]
 }
