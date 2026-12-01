@@ -1,7 +1,7 @@
 {
   "version": 2,
   "model": "dinov2-vits14-onnx-v1",
-  "exportedAt": "2026-12-01T20:42:04.735Z",
+  "exportedAt": "2026-12-01T20:42:08.877Z",
   "total": 16,
   "excelCount": 1479,
   "excelMeta": {
