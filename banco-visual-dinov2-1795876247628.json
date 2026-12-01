@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:18:16.847Z",
+  "updatedAt": "2026-12-01T17:18:20.063Z",
   "model": "DINOv2 ViT-S/14 (224x224)",
   "count": 19,
   "entries": [
@@ -6452,9 +6452,9 @@
       "category": "MaterialLinhaSeparacao_766cb216",
       "description": "EGEO DES COL VAN VIBE 90ml • Descrição expandida: egeo desodorante colonia van vibe 90ml",
       "sources": [],
-      "hits": 2,
-      "confidenceBoost": 0.01,
-      "updatedAt": "2026-12-01T17:18:16.841Z",
+      "hits": 3,
+      "confidenceBoost": 0.02,
+      "updatedAt": "2026-12-01T17:18:17.913Z",
       "productCode": "84213"
     },
     {
@@ -6876,9 +6876,9 @@
       "category": "MaterialLinhaSeparacao_766cb216",
       "description": "EGEO DES COL VAN VIBE 90ml • Descrição expandida: egeo desodorante colonia van vibe 90ml",
       "sources": [],
-      "hits": 1,
-      "confidenceBoost": 0,
-      "updatedAt": "2026-12-01T17:16:52.778Z",
+      "hits": 2,
+      "confidenceBoost": 0.01,
+      "updatedAt": "2026-12-01T17:18:18.963Z",
       "productCode": "84213"
     },
     {
