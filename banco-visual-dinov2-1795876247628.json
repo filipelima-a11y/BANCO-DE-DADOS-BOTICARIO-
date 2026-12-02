@@ -426,7 +426,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.233Z",
+      "updatedAt": "2026-12-02T13:46:15.438Z",
       "productCode": "82688"
     },
     {
@@ -843,7 +843,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.236Z",
+      "updatedAt": "2026-12-02T13:46:15.440Z",
       "productCode": "84214"
     },
     {
@@ -1256,7 +1256,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.239Z",
+      "updatedAt": "2026-12-02T13:46:15.444Z",
       "productCode": "84213"
     },
     {
@@ -1681,7 +1681,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.244Z",
+      "updatedAt": "2026-12-02T13:46:15.447Z",
       "productCode": "82689"
     },
     {
@@ -2106,7 +2106,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.247Z",
+      "updatedAt": "2026-12-02T13:46:15.450Z",
       "productCode": "85054"
     },
     {
@@ -2539,7 +2539,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.251Z",
+      "updatedAt": "2026-12-02T13:46:15.454Z",
       "productCode": "48313"
     },
     {
@@ -2708,7 +2708,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.255Z",
+      "updatedAt": "2026-12-02T13:46:15.458Z",
       "productCode": "48303"
     },
     {
@@ -3141,7 +3141,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.261Z",
+      "updatedAt": "2026-12-02T13:46:15.463Z",
       "productCode": "55659"
     },
     {
@@ -3574,7 +3574,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.270Z"
+      "updatedAt": "2026-12-02T13:46:15.467Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -3994,7 +3994,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.276Z",
+      "updatedAt": "2026-12-02T13:46:15.472Z",
       "productCode": "48315"
     },
     {
@@ -4399,7 +4399,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.281Z",
+      "updatedAt": "2026-12-02T13:46:15.479Z",
       "productCode": "89331"
     },
     {
@@ -4799,7 +4799,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.291Z",
+      "updatedAt": "2026-12-02T13:46:15.485Z",
       "productCode": "50881"
     },
     {
@@ -5208,7 +5208,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.302Z",
+      "updatedAt": "2026-12-02T13:46:15.491Z",
       "productCode": "51147"
     },
     {
@@ -5661,7 +5661,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.308Z",
+      "updatedAt": "2026-12-02T13:46:15.497Z",
       "productCode": "86116"
     },
     {
@@ -6070,7 +6070,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.316Z",
+      "updatedAt": "2026-12-02T13:46:15.503Z",
       "productCode": "94307"
     },
     {
@@ -6499,7 +6499,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.323Z",
+      "updatedAt": "2026-12-02T13:46:15.513Z",
       "productCode": "94308"
     },
     {
@@ -6927,7 +6927,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.331Z",
+      "updatedAt": "2026-12-02T13:46:15.522Z",
       "productCode": "88757"
     },
     {
@@ -7355,7 +7355,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.339Z",
+      "updatedAt": "2026-12-02T13:46:15.530Z",
       "productCode": "49766"
     },
     {
@@ -7783,7 +7783,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.347Z",
+      "updatedAt": "2026-12-02T13:46:15.537Z",
       "productCode": "50418"
     },
     {
@@ -8211,7 +8211,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:33:47.356Z",
+      "updatedAt": "2026-12-02T13:46:15.547Z",
       "productCode": "49765"
     },
     {
@@ -8636,10 +8636,10 @@
       "category": "Perfumaria Masculina",
       "description": "Uomini Road é um desodorante colônia masculino de 100ml com fragrância da família olfativa Amadeirada Aromática. O lançamento combina o frescor de especiarias frias, como cardamomo, com a força amadeirada do vetiver e do patchouli, apresentando notas de topo cítricas de bergamota e laranja amarga e uma base levemente licorosa.",
       "sources": [],
-      "sourceType": "web_ai",
+      "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T13:41:33.849Z",
+      "updatedAt": "2026-12-02T13:46:15.557Z",
       "productCode": "B52500"
     }
   ],
@@ -36484,5 +36484,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-02T13:41:35.878Z"
+  "updatedAt": "2026-12-02T13:46:16.004Z"
 }
