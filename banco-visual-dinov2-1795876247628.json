@@ -12061,9 +12061,9 @@
       "description": "UOMINI DES COL ROAD 100ML",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
+      "hits": 2,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T17:06:01.952Z",
+      "updatedAt": "2026-12-02T17:06:56.090Z",
       "productCode": "90061"
     }
   ],
@@ -61595,5 +61595,5 @@
     "count": 1987,
     "updatedAt": "2026-12-02T17:04:08.039Z"
   },
-  "updatedAt": "2026-12-02T17:06:02.428Z"
+  "updatedAt": "2026-12-02T17:06:56.517Z"
 }
