@@ -10776,10 +10776,10 @@
       "category": "464",
       "description": "90061",
       "sources": [],
-      "sourceType": "dino_db",
-      "hits": 1,
+      "sourceType": "excel_json",
+      "hits": 2,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:59:28.206Z",
+      "updatedAt": "2026-12-02T15:00:56.976Z",
       "productCode": "90061"
     },
     {
@@ -39052,5 +39052,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-02T14:59:28.698Z"
+  "updatedAt": "2026-12-02T15:00:57.455Z"
 }
