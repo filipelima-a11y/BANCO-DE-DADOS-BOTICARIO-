@@ -426,7 +426,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.598Z",
+      "updatedAt": "2026-12-02T14:27:22.731Z",
       "productCode": "82688"
     },
     {
@@ -843,7 +843,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.600Z",
+      "updatedAt": "2026-12-02T14:27:22.733Z",
       "productCode": "84214"
     },
     {
@@ -1256,7 +1256,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.602Z",
+      "updatedAt": "2026-12-02T14:27:22.736Z",
       "productCode": "84213"
     },
     {
@@ -1681,7 +1681,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.604Z",
+      "updatedAt": "2026-12-02T14:27:22.738Z",
       "productCode": "82689"
     },
     {
@@ -2106,7 +2106,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.607Z",
+      "updatedAt": "2026-12-02T14:27:22.741Z",
       "productCode": "85054"
     },
     {
@@ -2539,7 +2539,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.610Z",
+      "updatedAt": "2026-12-02T14:27:22.744Z",
       "productCode": "48313"
     },
     {
@@ -2708,7 +2708,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.614Z",
+      "updatedAt": "2026-12-02T14:27:22.748Z",
       "productCode": "48303"
     },
     {
@@ -3141,7 +3141,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.617Z",
+      "updatedAt": "2026-12-02T14:27:22.754Z",
       "productCode": "55659"
     },
     {
@@ -3574,7 +3574,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.621Z"
+      "updatedAt": "2026-12-02T14:27:22.763Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -3994,7 +3994,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.626Z",
+      "updatedAt": "2026-12-02T14:27:22.771Z",
       "productCode": "48315"
     },
     {
@@ -4399,7 +4399,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.632Z",
+      "updatedAt": "2026-12-02T14:27:22.784Z",
       "productCode": "89331"
     },
     {
@@ -4799,7 +4799,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.636Z",
+      "updatedAt": "2026-12-02T14:27:22.795Z",
       "productCode": "50881"
     },
     {
@@ -5208,7 +5208,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.641Z",
+      "updatedAt": "2026-12-02T14:27:22.804Z",
       "productCode": "51147"
     },
     {
@@ -5661,7 +5661,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.648Z",
+      "updatedAt": "2026-12-02T14:27:22.810Z",
       "productCode": "86116"
     },
     {
@@ -6070,7 +6070,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.654Z",
+      "updatedAt": "2026-12-02T14:27:22.817Z",
       "productCode": "94307"
     },
     {
@@ -6499,7 +6499,7 @@
       "sourceType": "web_ai",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.661Z",
+      "updatedAt": "2026-12-02T14:27:22.828Z",
       "productCode": "94308"
     },
     {
@@ -6927,7 +6927,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.672Z",
+      "updatedAt": "2026-12-02T14:27:22.840Z",
       "productCode": "88757"
     },
     {
@@ -7355,7 +7355,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.679Z",
+      "updatedAt": "2026-12-02T14:27:22.856Z",
       "productCode": "49766"
     },
     {
@@ -7783,7 +7783,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.688Z",
+      "updatedAt": "2026-12-02T14:27:22.866Z",
       "productCode": "50418"
     },
     {
@@ -8211,7 +8211,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.695Z",
+      "updatedAt": "2026-12-02T14:27:22.878Z",
       "productCode": "49765"
     },
     {
@@ -8639,7 +8639,7 @@
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:04:33.718Z",
+      "updatedAt": "2026-12-02T14:27:22.889Z",
       "productCode": "B52500"
     },
     {
@@ -9064,10 +9064,10 @@
       "category": "Perfumaria Masculina",
       "description": "Fragrância masculina da família olfativa Fougère Aldeídica que oferece um frescor extremo. Inspirada no ar puro das montanhas da Islândia, utiliza um ingrediente sustentável que evoca a sensação do vento frio, combinando notas aquosas e metálicas com um fundo amadeirado.",
       "sources": [],
-      "sourceType": "web_ai",
+      "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:19:45.641Z",
+      "updatedAt": "2026-12-02T14:27:22.901Z",
       "productCode": "89258"
     },
     {
@@ -9492,10 +9492,10 @@
       "category": "Embalagens",
       "description": "Sacola para presente na cor preta, com design estruturado e elegante. Ideal para acomodar kits e produtos de perfumaria ou cuidados pessoais, proporcionando uma apresentação sofisticada. Possui dimensões aproximadas de 24 x 9,5 x 30 cm.",
       "sources": [],
-      "sourceType": "web_ai",
+      "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:20:39.021Z",
+      "updatedAt": "2026-12-02T14:27:22.911Z",
       "productCode": "94008"
     },
     {
@@ -9920,10 +9920,10 @@
       "category": "Perfumaria Masculina",
       "description": "Fragrância masculina da família olfativa Fougère Fresco que combina o frescor clássico de notas cítricas e aromáticas com um toque metálico moderno e fundo amadeirado de cedro, inspirada em homens visionários.",
       "sources": [],
-      "sourceType": "web_ai",
+      "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:20:53.301Z",
+      "updatedAt": "2026-12-02T14:27:22.924Z",
       "productCode": "50662"
     },
     {
@@ -10348,10 +10348,10 @@
       "category": "Maquiagem",
       "description": "Batom líquido de longa duração com acabamento matte e alta pigmentação, prometendo até 18 horas de fixação sem retoques. A embalagem roxa com detalhes em listras horizontais e o selo da linha Glam são característicos da marca Eudora.",
       "sources": [],
-      "sourceType": "web_ai",
+      "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T14:21:41.612Z",
+      "updatedAt": "2026-12-02T14:27:22.936Z",
       "productCode": "91430"
     }
   ],
@@ -38196,5 +38196,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-02T14:21:44.910Z"
+  "updatedAt": "2026-12-02T14:27:23.607Z"
 }
