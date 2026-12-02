@@ -424,9 +424,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T19:10:29.535Z",
+      "updatedAt": "2026-12-02T19:11:37.329Z",
       "productCode": "82688"
     },
     {
@@ -841,9 +841,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-02T19:10:29.621Z",
+      "updatedAt": "2026-12-02T19:11:37.425Z",
       "productCode": "84214"
     },
     {
@@ -36056,5 +36056,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-02T19:10:48.849Z"
+  "updatedAt": "2026-12-02T19:11:38.036Z"
 }
