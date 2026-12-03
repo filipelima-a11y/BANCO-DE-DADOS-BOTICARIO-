@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:56:23.014Z",
+  "updatedAt": "2026-12-03T19:56:33.145Z",
   "entries": [
     {
       "id": "dino_1795876164787_2wvbr",
@@ -849,11 +849,11 @@
     {
       "id": "dino_1795876186241_qpvd7",
       "brand": "O Boticário",
-      "product": "Egeo Spicy Vibe Desodorante Colônia 90ml",
+      "product": "Egeo Spicy Vibe Desodorante Colônia",
       "productCode": "84213",
       "codigo_produto": "84213",
-      "category": "Perfumaria Masculina",
-      "description": "O Egeo Spicy Vibe é uma fragrância masculina da família olfativa Fougère Amadeirado que combina o impacto da pimenta preta com a faceta amadeirada da baunilha defumada. É um perfume vegano com proposta jovem e marcante.",
+      "category": "Desodorante Colônia",
+      "description": "Egeo Spicy Vibe é um desodorante colônia masculino da família olfativa Fougére Amadeirado. A fragrância apresenta uma combinação inusitada que contrasta o impacto da pimenta preta com a faceta amadeirada da baunilha defumada, resultando em um aroma intenso e cheio de personalidade. É um produto vegano e cruelty-free, com pirâmide olfativa composta por notas de topo de bergamota, limão e pimenta preta, corpo de sálvia e cardamomo, e fundo de baunilha, sândalo e musk.",
       "sources": [
         {
           "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErBTU14arN_wkb9YpMsI2QcZihfJAUpoc288glsVCRGN2amfo6Lrlvxug9rCaaYZvYOLDB4GgcelHnDX3HmxDiIiq9oimgEC5BfOmSop9c2Dqre0vj_iKRPYx10-SVQLsXqZrvoeQfl6_wvfQvzXoXTtVN",
@@ -1284,7 +1284,7 @@
         0
       ],
       "createdAt": "2026-12-03T19:49:52.392Z",
-      "updatedAt": "2026-12-03T19:56:20.172Z"
+      "updatedAt": "2026-12-03T19:56:33.089Z"
     },
     {
       "id": "dino_1795876203193_30siv",
