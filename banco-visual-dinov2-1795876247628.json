@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:56:35.862Z",
+  "updatedAt": "2026-12-03T19:56:45.868Z",
   "entries": [
     {
       "id": "dino_1795876164787_2wvbr",
@@ -1712,12 +1712,12 @@
     },
     {
       "id": "dino_1795876214800_verc7",
-      "brand": "Boticario",
-      "product": "Egeo Dolce Illusion Desodorante Colônia",
+      "brand": "O Boticário",
+      "product": "Egeo Dolce Illusion Desodorante Colônia 90ml",
       "productCode": "85054",
       "codigo_produto": "85054",
       "category": "Perfumaria",
-      "description": "Fragrância da família olfativa Oriental Gourmand que combina a cremosidade do marshmallow tostado com o toque vibrante do sorbet de groselha. O produto possui 90ml e utiliza a tecnologia \"Smell the Taste\" para criar uma experiência sensorial que remete ao paladar.",
+      "description": "O Egeo Dolce Illusion é uma fragrância unissex da família Oriental Gourmand, lançada para celebrar os 18 anos do icônico Egeo Dolce. Possui a tecnologia Smell the Taste que evoca o sabor dos ingredientes, combinando notas de Marshmallow Tostado, S'mores e Sorbet de Groselha para uma experiência doce, moderna e intensa.",
       "sources": [
         {
           "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1zVAmbHLxBWoe5eXaWIpzomhmZ2wpSWo4hQ_XxIWA-FHJrXjcMviETDGTr-gXtGVxAcPizgmBBoycfvlgJ9w4A0FHCmFO2-Or48Nai50es1m9HRmfrq649kre__xINQsj",
@@ -2130,9 +2130,37 @@
         -0.015503014392570028,
         0.01574264278391746
       ],
-      "colorProfile": [],
+      "colorProfile": [
+        0.599609375,
+        0.216796875,
+        0,
+        0,
+        0.01171875,
+        0,
+        0,
+        0,
+        0,
+        0.123046875,
+        0,
+        0,
+        0,
+        0.048828125,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "createdAt": "2026-12-03T19:49:52.398Z",
-      "updatedAt": "2026-12-03T19:49:52.398Z"
+      "updatedAt": "2026-12-03T19:56:45.811Z"
     },
     {
       "id": "dino_1795880934083_zea1z",
