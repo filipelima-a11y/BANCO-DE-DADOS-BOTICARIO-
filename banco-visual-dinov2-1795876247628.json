@@ -11624,10 +11624,10 @@
       "category": "Perfumaria e Cosméticos",
       "description": "Amostra em formato de sachê da linha Floratta Rose do Boticário. O produto é uma fragrância feminina da família olfativa Floral Floral, que combina notas de Mandarina, Cassis, Pêssego e Pimenta Rosa com um corpo floral de Rosa, Muguet, Ylang-Ylang e Gardênia. O design da embalagem em sachê (amostra) é caracterizado pelo fundo branco com ilustrações florais rosadas no canto superior e o nome da linha centralizado em um quadro.",
       "sources": [],
-      "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-03T20:51:31.083Z",
+      "sourceType": "dino_db",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-03T20:52:10.402Z",
       "productCode": "71803"
     }
   ],
@@ -68744,5 +68744,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T20:45:08.461Z"
   },
-  "updatedAt": "2026-12-03T20:51:43.833Z"
+  "updatedAt": "2026-12-03T20:52:10.931Z"
 }
