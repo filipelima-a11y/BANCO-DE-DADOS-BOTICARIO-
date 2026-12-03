@@ -10783,9 +10783,9 @@
       "description": "CBEM DES COL BDY SPLSH AMORUD V2 200ml",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-03T17:21:00.528Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-03T17:21:06.888Z",
       "productCode": "94308"
     }
   ],
@@ -67902,5 +67902,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T17:15:57.813Z"
   },
-  "updatedAt": "2026-12-03T17:21:01.005Z"
+  "updatedAt": "2026-12-03T17:21:07.406Z"
 }
