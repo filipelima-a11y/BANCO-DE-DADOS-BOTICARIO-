@@ -10818,7 +10818,7 @@
       "productCode": "51010"
     },
     {
-      "id": "dino_1796318141845_5l6ec",
+      "id": "dino_1796318163950_6i3jr",
       "embedding": [
         0.05466982120745192,
         0.07121590117701218,
@@ -11232,14 +11232,14 @@
         0.00043402777777777775
       ],
       "brand": "Boticario",
-      "product": "Item 94309",
-      "category": "482",
-      "description": "Item 94309",
+      "product": "CBEM DES COL BDY SPLSH R/ALG V5 200ml",
+      "category": "1426",
+      "description": "CBEM DES COL BDY SPLSH R/ALG V5 200ml",
       "sources": [],
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-03T17:15:41.922Z",
+      "updatedAt": "2026-12-03T17:16:04.003Z",
       "productCode": "94309"
     }
   ],
@@ -68356,5 +68356,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T17:15:57.813Z"
   },
-  "updatedAt": "2026-12-03T17:15:58.418Z"
+  "updatedAt": "2026-12-03T17:16:04.461Z"
 }
