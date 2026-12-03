@@ -9069,6 +9069,46 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T18:38:00.236Z",
       "productCode": "50831"
+    },
+    {
+      "id": "dino_1796323510326_r7b27",
+      "embedding": [],
+      "colorProfile": [
+        0,
+        0.22178819444444445,
+        0.4730902777777778,
+        0.21614583333333334,
+        0.0759548611111111,
+        0.010850694444444444,
+        0.002170138888888889,
+        0,
+        0.2504340277777778,
+        0.3871527777777778,
+        0.2751736111111111,
+        0.05642361111111111,
+        0.0234375,
+        0.006944444444444444,
+        0.00043402777777777775,
+        0,
+        0.00043402777777777775,
+        0.4075520833333333,
+        0.4210069444444444,
+        0.1332465277777778,
+        0.021701388888888888,
+        0.012586805555555556,
+        0.003472222222222222,
+        0
+      ],
+      "brand": "O Boticário",
+      "product": "Cuide-se Bem Amora Body Splash Desodorante Colônia",
+      "category": "Body Splash",
+      "description": "O Body Splash Cuide-se Bem Amora é uma colônia desodorante refrescante com fragrância frutal inspirada na amora (blackberry). Esta versão pertence à embalagem clássica da linha Cuide-se Bem, caracterizada pelo frasco cilíndrico transparente e escrita metalizada. (Frasco cilíndrico transparente contendo líquido roxo escuro. Apresenta o logotipo prateado 'BOTICÁRIO' e 'CUIDE-SE BEM' na parte superior. Possui uma ilustração estilizada de uma amora com um detalhe de coração no centro. O nome 'AMORA' aparece em branco dentro de uma faixa roxa arredondada, com a palavra 'BLACKBERRY' logo abaixo. Na base do frasco, há a informação de volume '200 ml - 6.7 fl. oz. - 83% V'. Esta é a versão 1 (embalagem antiga) da linha, antes do reposicionamento visual para 'Amora e Ameixa'. Na imagem, o OCR interpretou 'AMORA' incorretamente como 'AMORUDA'.\", \"referenceImageUrl\": \"https://static.enjoei.com.br/body-splash-amora-o-boticario-novo/z/1200x1200/80517565.jpg\"}```Of course! Here is the output in the requested JSON format. Please note that the)",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T18:45:10.326Z",
+      "productCode": "71360"
     }
   ],
   "excelMappings": [
@@ -66184,5 +66224,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T18:38:36.564Z"
   },
-  "updatedAt": "2026-12-03T18:38:37.163Z"
+  "updatedAt": "2026-12-03T18:45:10.597Z"
 }
