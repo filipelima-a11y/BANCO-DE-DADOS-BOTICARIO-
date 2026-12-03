@@ -11199,10 +11199,10 @@
       "category": "Perfumaria Feminina",
       "description": "Uma fragrância feminina marcante, jovem e envolvente inspirada na flor da Maçã de Vermont. Combina a delicadeza floral com a doçura do fruto, apresentando notas de frutas vermelhas e laranja na saída, um corpo floral puro e um fundo sofisticado com chocolate amargo e âmbar.",
       "sources": [],
-      "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-03T20:23:56.416Z",
+      "sourceType": "dino_db",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-03T20:26:15.071Z",
       "productCode": "48303"
     },
     {
@@ -68744,5 +68744,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T20:18:30.977Z"
   },
-  "updatedAt": "2026-12-03T20:26:14.046Z"
+  "updatedAt": "2026-12-03T20:26:16.342Z"
 }
