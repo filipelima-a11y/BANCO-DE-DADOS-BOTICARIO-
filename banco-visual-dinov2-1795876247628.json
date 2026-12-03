@@ -3959,9 +3959,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:13:01.890Z",
+      "updatedAt": "2026-12-03T13:13:54.811Z",
       "productCode": "94307"
     },
     {
@@ -4388,9 +4388,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:13:01.952Z",
+      "updatedAt": "2026-12-03T13:13:56.634Z",
       "productCode": "94308"
     },
     {
@@ -4816,9 +4816,9 @@
       "description": "Fragrância clássica masculina da família olfativa Fougère Aromático, que combina o frescor aromático com a força das madeiras. O produto apresentado possui a embalagem redesenhada (lançada em 2023), caracterizada por um acabamento fosco e uma textura que remete a estruturas rochosas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:13:02.082Z",
+      "updatedAt": "2026-12-03T13:13:58.610Z",
       "productCode": "49765"
     },
     {
@@ -68259,5 +68259,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T13:13:23.038Z"
   },
-  "updatedAt": "2026-12-03T13:13:54.517Z"
+  "updatedAt": "2026-12-03T13:13:59.390Z"
 }
