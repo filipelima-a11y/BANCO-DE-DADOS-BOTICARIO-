@@ -8246,7 +8246,7 @@
       "productCode": "82689"
     },
     {
-      "id": "dino_1796303434670_1bi14",
+      "id": "dino_1796303480491_vfy1l",
       "embedding": [
         0.001068195268695456,
         0.025156118696420315,
@@ -8663,14 +8663,14 @@
         0
       ],
       "brand": "Boticario",
-      "product": "Item 84213",
-      "category": "208",
-      "description": "Item 84213",
+      "product": "EGEO DES COL VAN VIBE 90ml",
+      "category": "1426",
+      "description": "EGEO DES COL VAN VIBE 90ml",
       "sources": [],
       "sourceType": "dino_db",
       "hits": 1,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:10:34.701Z",
+      "updatedAt": "2026-12-03T13:11:20.546Z",
       "productCode": "84213"
     }
   ],
@@ -66150,5 +66150,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T13:11:11.676Z"
   },
-  "updatedAt": "2026-12-03T13:11:12.276Z"
+  "updatedAt": "2026-12-03T13:11:20.997Z"
 }
