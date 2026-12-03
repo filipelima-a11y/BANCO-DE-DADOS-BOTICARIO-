@@ -8761,6 +8761,49 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T13:39:34.017Z",
       "productCode": "B84213"
+    },
+    {
+      "id": "dino_1796305202767_iresb",
+      "embedding": [],
+      "colorProfile": [
+        0.04296875,
+        0.3779296875,
+        0,
+        0,
+        0.0263671875,
+        0.0029296875,
+        0,
+        0,
+        0,
+        0.4384765625,
+        0.0537109375,
+        0,
+        0,
+        0.04296875,
+        0.013671875,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0009765625,
+        0,
+        0,
+        0,
+        0
+      ],
+      "brand": "O Boticário",
+      "product": "Egeo Dolce Illusion Desodorante Colônia 90ml",
+      "category": "Perfumaria",
+      "description": "Uma fragrância da família Oriental Gourmand que utiliza a tecnologia Smell the Taste para evocar o sabor dos ingredientes. Combina a cremosidade do marshmallow tostado (s'mores) com a vibração do sorbet de groselha, criando uma experiência doce, moderna e viciante.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T13:40:02.767Z",
+      "productCode": "85054"
     }
   ],
   "excelMappings": [
@@ -36604,5 +36647,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-03T13:39:36.561Z"
+  "updatedAt": "2026-12-03T13:40:02.810Z"
 }
