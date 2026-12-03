@@ -1030,9 +1030,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:12:56.545Z",
+      "updatedAt": "2026-12-03T13:13:40.519Z",
       "productCode": "55659"
     },
     {
@@ -1463,9 +1463,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:12:58.358Z"
+      "updatedAt": "2026-12-03T13:13:42.777Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -68259,5 +68259,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T13:13:23.038Z"
   },
-  "updatedAt": "2026-12-03T13:13:39.403Z"
+  "updatedAt": "2026-12-03T13:13:44.452Z"
 }
