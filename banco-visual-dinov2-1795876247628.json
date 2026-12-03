@@ -5244,9 +5244,9 @@
       "description": "Fragrância masculina da família olfativa Oriental Especiada, que combina notas quentes de pimenta preta e cardamomo com o calor envolvente do âmbar. Possui uma embalagem robusta com acabamento fosco e texturizado.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:13:02.144Z",
+      "updatedAt": "2026-12-03T13:14:00.734Z",
       "productCode": "49766"
     },
     {
@@ -5672,9 +5672,9 @@
       "description": "Uma fragrância masculina da família olfativa Amadeirado Especiado que combina o frescor cítrico e especiado com notas de couro e a rusticidade amadeirada do vetiver.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
+      "hits": 3,
       "confidenceBoost": 0,
-      "updatedAt": "2026-12-03T13:13:02.205Z",
+      "updatedAt": "2026-12-03T13:14:02.538Z",
       "productCode": "50418"
     },
     {
@@ -68259,5 +68259,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T13:13:23.038Z"
   },
-  "updatedAt": "2026-12-03T13:13:59.390Z"
+  "updatedAt": "2026-12-03T13:14:04.366Z"
 }
