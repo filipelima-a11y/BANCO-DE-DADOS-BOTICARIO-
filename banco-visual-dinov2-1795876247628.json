@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:57:03.967Z",
+  "updatedAt": "2026-12-03T19:57:13.517Z",
   "entries": [
     {
       "id": "dino_1795876164787_2wvbr",
@@ -1288,12 +1288,12 @@
     },
     {
       "id": "dino_1795876203193_30siv",
-      "brand": "Boticario",
-      "product": "Egeo Choc Desodorante Colônia",
+      "brand": "O Boticário",
+      "product": "Egeo Choc Desodorante Colônia 90ml",
       "productCode": "82689",
       "codigo_produto": "82689",
-      "category": "Perfumaria",
-      "description": "Fragrância feminina da linha Egeo com caminho olfativo Floriental Gourmand, apresentada em embalagem de 90 ml com cores rosa e marrom. A composição destaca notas de chocolate, creme de leite e chantilly, combinadas com toques florais de laranjeira e damasco.",
+      "category": "Perfumaria Feminina",
+      "description": "Fragrância feminina da família olfativa Floriental Gourmand que combina notas de chocolate, creme de leite e chantilly com um toque final de flor de laranjeira e damasco. Apresenta-se em embalagem sustentável sem alumínio.",
       "sources": [
         {
           "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEpq5zzmB4BaYky-Mmq7h2Mzw4D7I1ckLCHDuK6SN_8T43legT8pPOdWExmpfZUAWM2JCFHslpV1hYdAet5IDH4Uowzl-VTlWIe0Vu3cF_FTnx86w6_07mCjOWvf9Cja4j4LuDpJcq9KsgWNMbhMxcTmsFlH0dAta3kM7SQGWrqMGlTwaxinKR-9uUnId6N7pA5fdopF5b_cglyWj4XS4_",
@@ -1706,9 +1706,37 @@
         -0.020658995309533825,
         -0.006375198602045084
       ],
-      "colorProfile": [],
+      "colorProfile": [
+        0.3671875,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0869140625,
+        0.0126953125,
+        0,
+        0,
+        0.484375,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0478515625,
+        0.0009765625,
+        0,
+        0,
+        0
+      ],
       "createdAt": "2026-12-03T19:49:52.394Z",
-      "updatedAt": "2026-12-03T19:49:52.394Z"
+      "updatedAt": "2026-12-03T19:57:13.456Z"
     },
     {
       "id": "dino_1795876214800_verc7",
