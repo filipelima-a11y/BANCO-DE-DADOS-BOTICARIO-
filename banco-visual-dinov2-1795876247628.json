@@ -10767,9 +10767,9 @@
       "description": "FLORATTA DES COL ROSE V4 75ml",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-03T20:52:23.137Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-03T20:52:28.982Z",
       "productCode": "48313"
     }
   ],
@@ -67886,5 +67886,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T20:45:08.461Z"
   },
-  "updatedAt": "2026-12-03T20:52:23.569Z"
+  "updatedAt": "2026-12-03T20:52:29.495Z"
 }
