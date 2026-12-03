@@ -8804,6 +8804,49 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T13:40:02.767Z",
       "productCode": "85054"
+    },
+    {
+      "id": "dino_1796305217822_uvnf0",
+      "embedding": [],
+      "colorProfile": [
+        0.0224609375,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.009765625,
+        0.0048828125,
+        0,
+        0,
+        0.2314453125,
+        0.1044921875,
+        0,
+        0,
+        0.3349609375,
+        0,
+        0,
+        0,
+        0,
+        0.291015625,
+        0.0009765625,
+        0,
+        0,
+        0
+      ],
+      "brand": "O Boticário",
+      "product": "Egeo Vanilla Vibe Desodorante Colônia 90ml",
+      "category": "Perfumaria",
+      "description": "Uma fragrância feminina da família olfativa Oriental Especiada que combina a cremosidade da baunilha com o toque picante da pimenta rosa. É um produto vegano com notas de frutas vermelhas, coco e âmbar, ideal para o uso diário.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T13:40:17.822Z",
+      "productCode": "84213"
     }
   ],
   "excelMappings": [
@@ -36647,5 +36690,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-03T13:40:04.851Z"
+  "updatedAt": "2026-12-03T13:40:17.856Z"
 }
