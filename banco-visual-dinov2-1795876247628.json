@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:52:05.948Z",
+  "updatedAt": "2026-12-03T19:52:08.431Z",
   "entries": [
     {
       "id": "dino_1795876164787_2wvbr",
@@ -8238,8 +8238,8 @@
       "id": "dino_1796239019655_7osym",
       "brand": "O Boticário",
       "product": "Uomini Road Desodorante Colônia 100ml",
-      "productCode": "85303",
-      "codigo_produto": "85303",
+      "productCode": "90061",
+      "codigo_produto": "90061",
       "category": "Perfumaria Masculina",
       "description": "Uomini Road é uma fragrância masculina da família olfativa Amadeirada Aromática, lançada como uma versão moderna e intensa da linha Uomini. Inspirada pelo espírito de aventura e pela busca por caminhos autênticos, sua composição combina o frescor das especiarias frias, notas cítricas e aromáticas (como cardamomo e lavanda) com a força amadeirada do vetiver. O produto apresenta uma embalagem robusta em tons terrosos com texturas que remetem a estruturas rochosas e estradas.",
       "sources": [],
@@ -8659,7 +8659,7 @@
         0.01953125
       ],
       "createdAt": "2026-12-03T19:49:52.493Z",
-      "updatedAt": "2026-12-03T19:49:52.494Z"
+      "updatedAt": "2026-12-03T19:52:08.428Z"
     },
     {
       "id": "dino_1796241746833_vi5cn",
