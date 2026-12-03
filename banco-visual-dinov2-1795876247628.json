@@ -10346,12 +10346,12 @@
       "brand": "O Boticário",
       "product": "Body Splash Desodorante Colônia Cuide-se Bem Amoruda 200ml",
       "category": "Body Splash",
-      "description": "Fragrância frutal gourmand inspirada no cheirinho de amora para uma perfumação leve e divertida no dia a dia. Prolonga a sensação de pós-banho com frescor e notas frutais. Produto vegano e cruelty free.",
+      "description": "Fragrância frutal gourmand inspirada no cheirinho de amora (blackberry), com 92% de ingredientes de origem natural e fórmula vegana. Proporciona perfumação leve e frescor pós-banho.",
       "sources": [],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-03T18:03:10.489Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-03T18:03:23.563Z",
       "productCode": "85920"
     }
   ],
@@ -67468,5 +67468,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T17:55:48.130Z"
   },
-  "updatedAt": "2026-12-03T18:03:13.626Z"
+  "updatedAt": "2026-12-03T18:03:23.630Z"
 }
