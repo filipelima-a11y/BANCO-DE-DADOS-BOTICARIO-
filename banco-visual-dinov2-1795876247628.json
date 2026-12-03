@@ -9924,9 +9924,9 @@
       "description": "O Body Splash Desodorante Colônia Cuide-se Bem Amoruda traz uma fragrância frutal inspirada no cheirinho de amora. É ideal para prolongar a sensação de frescor após o banho e manter a pele perfumada ao longo do dia.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-03T18:00:47.420Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-03T18:00:53.429Z",
       "productCode": "85920"
     },
     {
@@ -67468,5 +67468,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T17:55:48.130Z"
   },
-  "updatedAt": "2026-12-03T18:00:47.937Z"
+  "updatedAt": "2026-12-03T18:00:53.951Z"
 }
