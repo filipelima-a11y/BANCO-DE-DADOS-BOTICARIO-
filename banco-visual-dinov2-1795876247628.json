@@ -9241,6 +9241,49 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T14:55:53.254Z",
       "productCode": "86116"
+    },
+    {
+      "id": "dino_1796309764289_4u03k",
+      "embedding": [],
+      "colorProfile": [
+        0.0048828125,
+        0.048828125,
+        0,
+        0,
+        0.6572265625,
+        0.033203125,
+        0,
+        0.0009765625,
+        0.1181640625,
+        0,
+        0,
+        0,
+        0,
+        0.0791015625,
+        0.001953125,
+        0,
+        0.0029296875,
+        0.0390625,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.013671875
+      ],
+      "brand": "O Boticário",
+      "product": "Cuide-se Bem Nuvem Body Splash Desodorante Colônia 200ml",
+      "category": "Perfumaria",
+      "description": "O Body Splash Cuide-se Bem Nuvem oferece uma fragrância confortável, leve e fresca, ideal para prolongar a sensação de pós-banho. Com fórmula vegana e 94,1% de ingredientes naturais, perfuma e auxilia na hidratação da pele ao longo do dia.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T14:56:04.289Z",
+      "productCode": "51147"
     }
   ],
   "excelMappings": [
@@ -37084,5 +37127,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-03T14:55:55.243Z"
+  "updatedAt": "2026-12-03T14:56:04.332Z"
 }
