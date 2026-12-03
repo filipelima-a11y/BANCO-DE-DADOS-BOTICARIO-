@@ -8890,6 +8890,49 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T13:40:36.973Z",
       "productCode": "82688"
+    },
+    {
+      "id": "dino_1796305251556_t3mvg",
+      "embedding": [],
+      "colorProfile": [
+        0.265625,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.1689453125,
+        0.015625,
+        0,
+        0,
+        0.3623046875,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.1875,
+        0,
+        0,
+        0,
+        0
+      ],
+      "brand": "O Boticário",
+      "product": "Egeo Choc Desodorante Colônia",
+      "category": "Perfumaria",
+      "description": "Fragrância feminina da família olfativa Floriental Gourmand que combina notas de chocolate, creme de leite e chantilly com um toque de flor de laranjeira e damasco. É uma colônia doce e divertida, ideal para quem gosta de fragrâncias gourmand envolventes.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T13:40:51.556Z",
+      "productCode": "82689"
     }
   ],
   "excelMappings": [
@@ -36733,5 +36776,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-03T13:40:39.494Z"
+  "updatedAt": "2026-12-03T13:40:51.598Z"
 }
