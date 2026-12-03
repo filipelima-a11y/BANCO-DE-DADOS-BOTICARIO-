@@ -9112,6 +9112,49 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T14:54:35.526Z",
       "productCode": "85920"
+    },
+    {
+      "id": "dino_1796309701484_4ouzp",
+      "embedding": [],
+      "colorProfile": [
+        0.0966796875,
+        0.1689453125,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.005859375,
+        0.3720703125,
+        0,
+        0,
+        0.2919921875,
+        0.048828125,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0126953125,
+        0,
+        0,
+        0.0029296875
+      ],
+      "brand": "O Boticário",
+      "product": "Body Splash Desodorante Colônia Cuide-se Bem Rosa e Algodão 200ml",
+      "category": "Perfumaria",
+      "description": "O Body Splash Cuide-se Bem Rosa e Algodão é uma fragrância floral delicada que prolonga a sensação de frescor pós-banho. Sua fórmula vegana contém 91,7% de ingredientes naturais, combinando a suavidade da rosa com o conforto do algodão para uma perfumação leve ao longo do dia.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T14:55:01.484Z",
+      "productCode": "88395"
     }
   ],
   "excelMappings": [
@@ -36955,5 +36998,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-03T14:54:37.829Z"
+  "updatedAt": "2026-12-03T14:55:01.526Z"
 }
