@@ -11237,9 +11237,9 @@
       "description": "CBEM DES COL BDY SPLSH R/ALG V5 200ml",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-03T16:40:29.384Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-03T16:40:38.450Z",
       "productCode": "94309"
     }
   ],
@@ -68356,5 +68356,5 @@
     "count": 1987,
     "updatedAt": "2026-12-03T16:40:15.784Z"
   },
-  "updatedAt": "2026-12-03T16:40:29.836Z"
+  "updatedAt": "2026-12-03T16:40:38.978Z"
 }
