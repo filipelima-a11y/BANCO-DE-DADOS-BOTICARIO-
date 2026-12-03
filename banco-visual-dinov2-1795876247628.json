@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:52:11.382Z",
+  "updatedAt": "2026-12-03T19:56:20.231Z",
   "entries": [
     {
       "id": "dino_1795876164787_2wvbr",
@@ -848,12 +848,12 @@
     },
     {
       "id": "dino_1795876186241_qpvd7",
-      "brand": "Boticario",
-      "product": "Egeo Vanilla Vibe Desodorante Colônia",
+      "brand": "O Boticário",
+      "product": "Egeo Spicy Vibe Desodorante Colônia 90ml",
       "productCode": "84213",
       "codigo_produto": "84213",
-      "category": "Perfumaria",
-      "description": "Fragrância feminina de 90ml da linha Egeo, apresentada em uma embalagem com design ondulado nas cores azul e rosa. O produto possui uma família olfativa Oriental Ambarada, combinando a cremosidade da baunilha com o toque picante da pimenta rosa.",
+      "category": "Perfumaria Masculina",
+      "description": "O Egeo Spicy Vibe é uma fragrância masculina da família olfativa Fougère Amadeirado que combina o impacto da pimenta preta com a faceta amadeirada da baunilha defumada. É um perfume vegano com proposta jovem e marcante.",
       "sources": [
         {
           "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErBTU14arN_wkb9YpMsI2QcZihfJAUpoc288glsVCRGN2amfo6Lrlvxug9rCaaYZvYOLDB4GgcelHnDX3HmxDiIiq9oimgEC5BfOmSop9c2Dqre0vj_iKRPYx10-SVQLsXqZrvoeQfl6_wvfQvzXoXTtVN",
@@ -1254,9 +1254,37 @@
         -0.017833583337963234,
         0.021385183781543287
       ],
-      "colorProfile": [],
+      "colorProfile": [
+        0,
+        0,
+        0,
+        0,
+        0.1611328125,
+        0,
+        0,
+        0,
+        0,
+        0.451171875,
+        0.005859375,
+        0,
+        0.0078125,
+        0.3251953125,
+        0,
+        0,
+        0,
+        0,
+        0.0078125,
+        0,
+        0,
+        0.0224609375,
+        0.0185546875,
+        0,
+        0,
+        0,
+        0
+      ],
       "createdAt": "2026-12-03T19:49:52.392Z",
-      "updatedAt": "2026-12-03T19:49:52.392Z"
+      "updatedAt": "2026-12-03T19:56:20.172Z"
     },
     {
       "id": "dino_1795876203193_30siv",
