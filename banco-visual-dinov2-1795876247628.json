@@ -8847,6 +8847,49 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-03T13:40:17.822Z",
       "productCode": "84213"
+    },
+    {
+      "id": "dino_1796305236973_3s3i6",
+      "embedding": [],
+      "colorProfile": [
+        0.017578125,
+        0.0048828125,
+        0,
+        0,
+        0.279296875,
+        0.009765625,
+        0,
+        0,
+        0,
+        0.2587890625,
+        0.19921875,
+        0,
+        0,
+        0.23046875,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "brand": "O Boticário",
+      "product": "Egeo Dolce Desodorante Colônia 90ml",
+      "category": "Perfumaria Feminina",
+      "description": "Fragrância feminina da família olfativa Oriental Gourmand, com perfil açucarado que combina notas de marshmallow, sorvete de framboesa, algodão-doce e baunilha. Possui embalagem sustentável sem alumínio.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-03T13:40:36.973Z",
+      "productCode": "82688"
     }
   ],
   "excelMappings": [
@@ -36690,5 +36733,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-03T13:40:20.106Z"
+  "updatedAt": "2026-12-03T13:40:37.016Z"
 }
