@@ -1679,9 +1679,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-04T18:37:39.178Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-04T18:48:03.590Z",
       "productCode": "82689"
     },
     {
@@ -2128,10 +2128,10 @@
           "title": "paradea.it"
         }
       ],
-      "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-04T18:43:01.287Z",
+      "sourceType": "web_ai",
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-04T18:48:05.684Z",
       "productCode": "85054"
     },
     {
@@ -70469,5 +70469,5 @@
     "count": 1987,
     "updatedAt": "2026-12-04T18:38:30.339Z"
   },
-  "updatedAt": "2026-12-04T18:48:03.359Z"
+  "updatedAt": "2026-12-04T18:48:07.575Z"
 }
