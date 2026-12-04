@@ -1254,9 +1254,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-04T18:37:37.407Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-04T18:48:01.511Z",
       "productCode": "84213"
     },
     {
@@ -70469,5 +70469,5 @@
     "count": 1987,
     "updatedAt": "2026-12-04T18:38:30.339Z"
   },
-  "updatedAt": "2026-12-04T18:48:00.262Z"
+  "updatedAt": "2026-12-04T18:48:03.359Z"
 }
