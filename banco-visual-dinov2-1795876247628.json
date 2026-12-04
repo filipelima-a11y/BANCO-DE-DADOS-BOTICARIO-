@@ -12925,9 +12925,9 @@
       "description": "O Egeo Spicy Vibe é uma fragrância masculina da família olfativa Fougère Amadeirado. Ela apresenta uma combinação inusitada que contrasta o impacto da pimenta preta com o toque amadeirado da baunilha defumada, resultando em um aroma intenso e cheio de personalidade. É um produto vegano e possui embalagem sustentável.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-04T19:05:40.749Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-04T19:06:54.341Z",
       "productCode": "84214"
     },
     {
@@ -62946,5 +62946,5 @@
     "count": 1987,
     "updatedAt": "2026-12-04T18:38:30.339Z"
   },
-  "updatedAt": "2026-12-04T19:06:53.185Z"
+  "updatedAt": "2026-12-04T19:06:55.441Z"
 }
