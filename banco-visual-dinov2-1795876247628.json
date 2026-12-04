@@ -6497,9 +6497,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-04T20:53:57.437Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-04T20:54:40.227Z",
       "productCode": "94308"
     },
     {
@@ -6925,9 +6925,9 @@
       "description": "Uma fragrância masculina intensa e sensual da família Oriental Especiada. Coffee Man Spicy combina o exclusivo extrato de café arábica com notas picantes de pimenta vermelha e a sofisticação do couro, criando um aroma marcante e sedutor.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-04T20:53:58.595Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-04T20:54:41.268Z",
       "productCode": "88757"
     },
     {
@@ -7353,9 +7353,9 @@
       "description": "Fragrância clássica masculina da família olfativa Fougère Aromático, que combina o frescor aromático com a força das madeiras. O produto apresentado possui a embalagem redesenhada (lançada em 2023), caracterizada por um acabamento fosco e uma textura que remete a estruturas rochosas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-04T20:53:59.625Z",
+      "hits": 3,
+      "confidenceBoost": 0.07,
+      "updatedAt": "2026-12-04T20:54:42.197Z",
       "productCode": "49765"
     },
     {
@@ -36912,5 +36912,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-04T20:54:40.106Z"
+  "updatedAt": "2026-12-04T20:54:43.145Z"
 }
