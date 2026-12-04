@@ -8637,9 +8637,9 @@
       "description": "Uomini Road é uma fragrância masculina da família olfativa Amadeirada Aromática, lançada como uma versão moderna e intensa da linha Uomini. Inspirada pelo espírito de aventura e pela busca por caminhos autênticos, sua composição combina o frescor das especiarias frias, notas cítricas e aromáticas (como cardamomo e lavanda) com a força amadeirada do vetiver. O produto apresenta uma embalagem robusta em tons terrosos com texturas que remetem a estruturas rochosas e estradas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-04T18:36:37.673Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-04T18:38:11.223Z",
       "productCode": "85303"
     },
     {
@@ -9065,9 +9065,9 @@
       "description": "Quasar Ice é uma fragrância da família olfativa Fougère Aldeídica que proporciona um frescor limpo, metálico e aquoso. Inspirada no ar puro do topo da montanha Valahnúkur, na Islândia, utiliza um ingrediente sustentável derivado de resíduos de papel Pinus FSC para evocar a sensação de um vento frio extremo.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-04T18:36:37.683Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-04T18:38:12.971Z",
       "productCode": "50831"
     }
   ],
@@ -66184,5 +66184,5 @@
     "count": 1987,
     "updatedAt": "2026-12-04T18:37:23.648Z"
   },
-  "updatedAt": "2026-12-04T18:38:11.005Z"
+  "updatedAt": "2026-12-04T18:38:14.716Z"
 }
