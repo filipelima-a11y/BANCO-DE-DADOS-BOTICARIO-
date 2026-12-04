@@ -9065,9 +9065,9 @@
       "description": "Quasar Ice é uma fragrância da família olfativa Fougère Aldeídica que proporciona um frescor limpo, metálico e aquoso. Inspirada no ar puro do topo da montanha Valahnúkur, na Islândia, utiliza um ingrediente sustentável derivado de resíduos de papel Pinus FSC para evocar a sensação de um vento frio extremo.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-04T20:53:33.933Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-04T20:54:04.212Z",
       "productCode": "50831"
     }
   ],
@@ -36912,5 +36912,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-04T20:54:04.079Z"
+  "updatedAt": "2026-12-04T20:54:07.415Z"
 }
