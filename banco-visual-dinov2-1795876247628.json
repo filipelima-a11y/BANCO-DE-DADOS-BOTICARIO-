@@ -1254,9 +1254,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-04T20:53:33.808Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-04T20:53:42.602Z",
       "productCode": "84213"
     },
     {
@@ -1679,9 +1679,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-04T20:53:33.814Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-04T20:53:43.691Z",
       "productCode": "82689"
     },
     {
@@ -2104,9 +2104,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-04T20:53:33.818Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-04T20:53:44.927Z",
       "productCode": "85054"
     },
     {
@@ -36912,5 +36912,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-04T20:53:42.450Z"
+  "updatedAt": "2026-12-04T20:53:45.957Z"
 }
