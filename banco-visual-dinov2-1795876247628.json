@@ -9149,6 +9149,46 @@
       "confidenceBoost": 0.03,
       "updatedAt": "2026-12-04T13:15:48.661Z",
       "productCode": "85054"
+    },
+    {
+      "id": "dino_1796390166730_oglih",
+      "embedding": [],
+      "colorProfile": [
+        0,
+        0.014756944444444444,
+        0.020833333333333332,
+        0.09678819444444445,
+        0.4314236111111111,
+        0.3953993055555556,
+        0.04079861111111111,
+        0,
+        0.001736111111111111,
+        0.022135416666666668,
+        0.044270833333333336,
+        0.33984375,
+        0.1462673611111111,
+        0.3854166666666667,
+        0.06032986111111111,
+        0,
+        0,
+        0.020833333333333332,
+        0.010850694444444444,
+        0.1076388888888889,
+        0.3272569444444444,
+        0.3185763888888889,
+        0.2065972222222222,
+        0.008246527777777778
+      ],
+      "brand": "O Boticário",
+      "product": "Egeo Vanilla Vibe Desodorante Colônia",
+      "category": "Perfumaria",
+      "description": "O Egeo Vanilla Vibe Desodorante Colônia traz uma fragrância feminina oriental aditiva e sutilmente especiada. Combina a cremosidade da baunilha com o toque picante da pimenta rosa, além de notas de frutas vermelhas, bergamota, coco e pétalas de rosa. É uma fragrância vegana, ideal para quem busca uma perfumação marcante e jovial.",
+      "sources": [],
+      "sourceType": "web_ai",
+      "hits": 1,
+      "confidenceBoost": 0.03,
+      "updatedAt": "2026-12-04T13:16:06.730Z",
+      "productCode": "84213"
     }
   ],
   "excelMappings": [
@@ -66264,5 +66304,5 @@
     "count": 1987,
     "updatedAt": "2026-12-04T13:05:48.268Z"
   },
-  "updatedAt": "2026-12-04T13:15:50.889Z"
+  "updatedAt": "2026-12-04T13:16:06.812Z"
 }
