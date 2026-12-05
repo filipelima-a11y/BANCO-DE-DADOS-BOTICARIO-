@@ -17215,9 +17215,9 @@
       "description": "GLAMOUR DES COL DIVA 75ml V2",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T15:03:08.299Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T15:05:27.167Z",
       "productCode": "81108"
     },
     {
@@ -75184,5 +75184,5 @@
     "count": 1987,
     "updatedAt": "2026-12-05T13:39:34.038Z"
   },
-  "updatedAt": "2026-12-05T15:05:26.179Z"
+  "updatedAt": "2026-12-05T15:05:28.766Z"
 }
