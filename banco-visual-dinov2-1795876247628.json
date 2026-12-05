@@ -15322,7 +15322,7 @@
             0,
             0
           ],
-          "addedAt": "2026-12-05T15:33:45.645Z"
+          "addedAt": "2026-12-05T15:34:14.233Z"
         },
         {
           "embedding": [
@@ -16162,9 +16162,9 @@
       "description": "Fragrância clássica masculina da família olfativa Fougère Aromático, que combina o frescor aromático com a força das madeiras. O produto apresentado possui a embalagem redesenhada (lançada em 2023), caracterizada por um acabamento fosco e uma textura que remete a estruturas rochosas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T15:34:14.233Z",
+      "hits": 6,
+      "confidenceBoost": 0.13,
+      "updatedAt": "2026-12-05T15:34:17.046Z",
       "productCode": "49765"
     },
     {
@@ -19529,7 +19529,7 @@
             0,
             0.01953125
           ],
-          "addedAt": "2026-12-05T15:27:49.305Z"
+          "addedAt": "2026-12-05T15:33:46.018Z"
         },
         {
           "embedding": [
@@ -19954,10 +19954,10 @@
       "description": "Uomini Road é uma fragrância masculina da família olfativa Amadeirada Aromática, lançada como uma versão moderna e intensa da linha Uomini. Inspirada pelo espírito de aventura e pela busca por caminhos autênticos, sua composição combina o frescor das especiarias frias, notas cítricas e aromáticas (como cardamomo e lavanda) com a força amadeirada do vetiver. O produto apresenta uma embalagem robusta em tons terrosos com texturas que remetem a estruturas rochosas e estradas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-05T15:33:46.018Z",
-      "productCode": "85303"
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-05T15:34:18.330Z",
+      "productCode": "90061"
     },
     {
       "id": "dino_1796241746833_vi5cn",
@@ -117782,5 +117782,5 @@
     "count": 3975,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T15:34:15.916Z"
+  "updatedAt": "2026-12-05T15:34:19.461Z"
 }
