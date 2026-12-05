@@ -4872,9 +4872,9 @@
       "description": "Frasco cilíndrico de 200ml com líquido rosado e válvula spray dourada, pertencente à linha Cuide-se Bem de O Boticário. A embalagem apresenta o nome da fragrância \"Deleite\" em uma etiqueta rosa, acompanhado da ilustração de uma vaca e o termo \"Delight\" logo abaixo.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:26:49.531Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T13:27:48.114Z",
       "productCode": "50881"
     },
     {
@@ -5281,9 +5281,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:26:49.537Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T13:27:49.364Z",
       "productCode": "51147"
     },
     {
@@ -5734,9 +5734,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:26:49.546Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T13:27:50.514Z",
       "productCode": "86116"
     },
     {
@@ -44212,5 +44212,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T13:27:47.382Z"
+  "updatedAt": "2026-12-05T13:27:50.520Z"
 }
