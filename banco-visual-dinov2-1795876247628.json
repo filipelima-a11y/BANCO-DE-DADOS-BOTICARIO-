@@ -16745,7 +16745,7 @@
             0,
             0.001953125
           ],
-          "addedAt": "2026-12-05T16:03:56.470Z"
+          "addedAt": "2026-12-05T16:04:40.778Z"
         }
       ],
       "variationCount": 1,
@@ -16755,9 +16755,9 @@
       "description": "Uma fragrância masculina da família olfativa Amadeirado Especiado que combina o frescor cítrico e especiado com notas de couro e a rusticidade amadeirada do vetiver.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 4,
-      "confidenceBoost": 0.09000000000000001,
-      "updatedAt": "2026-12-05T16:04:40.778Z",
+      "hits": 5,
+      "confidenceBoost": 0.11000000000000001,
+      "updatedAt": "2026-12-05T16:05:36.843Z",
       "productCode": "50418"
     },
     {
@@ -46300,5 +46300,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T16:05:35.861Z"
+  "updatedAt": "2026-12-05T16:05:37.958Z"
 }
