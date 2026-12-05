@@ -778,7 +778,7 @@
             -0.0012537645950726406
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:22.845Z"
+          "addedAt": "2026-12-05T16:16:59.682Z"
         }
       ],
       "variationCount": 1,
@@ -817,9 +817,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:34.036Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:11.168Z",
       "productCode": "82688"
     },
     {
@@ -1600,7 +1600,7 @@
             -0.04191502495096971
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:24.566Z"
+          "addedAt": "2026-12-05T16:16:59.710Z"
         }
       ],
       "variationCount": 1,
@@ -1627,9 +1627,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:36.027Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:11.194Z",
       "productCode": "84214"
     },
     {
@@ -2410,7 +2410,7 @@
             0.021385183781543287
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:26.509Z"
+          "addedAt": "2026-12-05T16:16:59.715Z"
         }
       ],
       "variationCount": 1,
@@ -2433,9 +2433,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:38.551Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:11.444Z",
       "productCode": "84213"
     },
     {
@@ -3216,7 +3216,7 @@
             -0.006375198602045084
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:28.448Z"
+          "addedAt": "2026-12-05T16:16:59.720Z"
         }
       ],
       "variationCount": 1,
@@ -3251,9 +3251,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:41.067Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:11.760Z",
       "productCode": "82689"
     },
     {
@@ -4034,7 +4034,7 @@
             0.01574264278391746
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:30.352Z"
+          "addedAt": "2026-12-05T16:16:59.725Z"
         }
       ],
       "variationCount": 1,
@@ -4069,9 +4069,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:43.672Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:12.058Z",
       "productCode": "85054"
     },
     {
@@ -4852,7 +4852,7 @@
             0.0005814620464218059
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:32.184Z"
+          "addedAt": "2026-12-05T16:16:59.731Z"
         }
       ],
       "variationCount": 1,
@@ -4895,9 +4895,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:45.595Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:12.358Z",
       "productCode": "48313"
     },
     {
@@ -5166,7 +5166,7 @@
             0.08330602174795618
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:34.117Z"
+          "addedAt": "2026-12-05T16:16:59.739Z"
         }
       ],
       "variationCount": 1,
@@ -5201,9 +5201,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:47.199Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:12.642Z",
       "productCode": "48303"
     },
     {
@@ -5984,7 +5984,7 @@
             0.019775400071675654
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:36.618Z"
+          "addedAt": "2026-12-05T16:16:59.745Z"
         }
       ],
       "variationCount": 1,
@@ -6027,9 +6027,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:47.385Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:12.962Z",
       "productCode": "55659"
     },
     {
@@ -6810,7 +6810,7 @@
             -0.0028911753778380705
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:39.152Z"
+          "addedAt": "2026-12-05T16:16:59.753Z"
         }
       ],
       "variationCount": 1,
@@ -6853,9 +6853,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:47.508Z"
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:13.310Z"
     },
     {
       "id": "dino_1796072508250_qgmbo",
@@ -7635,7 +7635,7 @@
             -0.0306253506632359
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:41.663Z"
+          "addedAt": "2026-12-05T16:16:59.761Z"
         }
       ],
       "variationCount": 1,
@@ -7666,9 +7666,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:47.643Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:13.610Z",
       "productCode": "48315"
     },
     {
@@ -8449,7 +8449,7 @@
             0.0058343057035633835
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:44.258Z"
+          "addedAt": "2026-12-05T16:16:59.771Z"
         }
       ],
       "variationCount": 1,
@@ -8464,9 +8464,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:47.759Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:13.917Z",
       "productCode": "89331"
     },
     {
@@ -9247,7 +9247,7 @@
             -0.00584231262636942
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:46.237Z"
+          "addedAt": "2026-12-05T16:16:59.781Z"
         }
       ],
       "variationCount": 1,
@@ -9257,9 +9257,9 @@
       "description": "Frasco cilíndrico de 200ml com líquido rosado e válvula spray dourada, pertencente à linha Cuide-se Bem de O Boticário. A embalagem apresenta o nome da fragrância \"Deleite\" em uma etiqueta rosa, acompanhado da ilustração de uma vaca e o termo \"Delight\" logo abaixo.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:47.877Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:14.210Z",
       "productCode": "50881"
     },
     {
@@ -10040,7 +10040,7 @@
             0.017651807621163508
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:47.261Z"
+          "addedAt": "2026-12-05T16:16:59.794Z"
         }
       ],
       "variationCount": 1,
@@ -10059,9 +10059,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.229Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:14.492Z",
       "productCode": "51147"
     },
     {
@@ -10842,7 +10842,7 @@
             0.0166485922035274
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:47.424Z"
+          "addedAt": "2026-12-05T16:16:59.805Z"
         }
       ],
       "variationCount": 1,
@@ -10905,9 +10905,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.491Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:14.819Z",
       "productCode": "86116"
     },
     {
@@ -11688,7 +11688,7 @@
             0.02241241957971296
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:47.552Z"
+          "addedAt": "2026-12-05T16:16:59.815Z"
         }
       ],
       "variationCount": 1,
@@ -11707,9 +11707,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.570Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:15.119Z",
       "productCode": "94307"
     },
     {
@@ -12490,7 +12490,7 @@
             0.0063736295802229335
           ],
           "colorProfile": null,
-          "addedAt": "2026-12-05T16:15:47.683Z"
+          "addedAt": "2026-12-05T16:16:59.830Z"
         }
       ],
       "variationCount": 1,
@@ -12529,9 +12529,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.652Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:15.424Z",
       "productCode": "94308"
     },
     {
@@ -13368,7 +13368,7 @@
             0.0048828125,
             0.033203125
           ],
-          "addedAt": "2026-12-05T16:15:47.798Z"
+          "addedAt": "2026-12-05T16:16:59.847Z"
         }
       ],
       "variationCount": 1,
@@ -13378,9 +13378,9 @@
       "description": "Uma fragrância masculina intensa e sensual da família Oriental Especiada. Coffee Man Spicy combina o exclusivo extrato de café arábica com notas picantes de pimenta vermelha e a sofisticação do couro, criando um aroma marcante e sedutor.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.734Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:15.715Z",
       "productCode": "88757"
     },
     {
@@ -14217,7 +14217,7 @@
             0,
             0
           ],
-          "addedAt": "2026-12-05T16:15:48.092Z"
+          "addedAt": "2026-12-05T16:16:59.862Z"
         }
       ],
       "variationCount": 1,
@@ -14227,9 +14227,9 @@
       "description": "Fragrância clássica masculina da família olfativa Fougère Aromático, que combina o frescor aromático com a força das madeiras. O produto apresentado possui a embalagem redesenhada (lançada em 2023), caracterizada por um acabamento fosco e uma textura que remete a estruturas rochosas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.892Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:16.004Z",
       "productCode": "49765"
     },
     {
@@ -15066,7 +15066,7 @@
             0,
             0.0009765625
           ],
-          "addedAt": "2026-12-05T16:15:48.295Z"
+          "addedAt": "2026-12-05T16:16:59.876Z"
         }
       ],
       "variationCount": 1,
@@ -15076,9 +15076,9 @@
       "description": "Fragrância masculina da família olfativa Oriental Especiada, que combina notas quentes de pimenta preta e cardamomo com o calor envolvente do âmbar. Possui uma embalagem robusta com acabamento fosco e texturizado.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:48.987Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:16.349Z",
       "productCode": "49766"
     },
     {
@@ -15915,7 +15915,7 @@
             0,
             0.001953125
           ],
-          "addedAt": "2026-12-05T16:15:48.531Z"
+          "addedAt": "2026-12-05T16:16:59.893Z"
         }
       ],
       "variationCount": 1,
@@ -15925,9 +15925,9 @@
       "description": "Uma fragrância masculina da família olfativa Amadeirado Especiado que combina o frescor cítrico e especiado com notas de couro e a rusticidade amadeirada do vetiver.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:49.074Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:16.629Z",
       "productCode": "50418"
     },
     {
@@ -16764,7 +16764,7 @@
             0,
             0.01953125
           ],
-          "addedAt": "2026-12-05T16:15:48.609Z"
+          "addedAt": "2026-12-05T16:16:59.908Z"
         }
       ],
       "variationCount": 1,
@@ -16774,9 +16774,9 @@
       "description": "Uomini Road é uma fragrância masculina da família olfativa Amadeirada Aromática, lançada como uma versão moderna e intensa da linha Uomini. Inspirada pelo espírito de aventura e pela busca por caminhos autênticos, sua composição combina o frescor das especiarias frias, notas cítricas e aromáticas (como cardamomo e lavanda) com a força amadeirada do vetiver. O produto apresenta uma embalagem robusta em tons terrosos com texturas que remetem a estruturas rochosas e estradas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:49.142Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:16.909Z",
       "productCode": "85303"
     },
     {
@@ -17613,7 +17613,7 @@
             0,
             0
           ],
-          "addedAt": "2026-12-05T16:15:48.695Z"
+          "addedAt": "2026-12-05T16:16:59.926Z"
         }
       ],
       "variationCount": 1,
@@ -17623,9 +17623,9 @@
       "description": "Quasar Ice é uma fragrância da família olfativa Fougère Aldeídica que proporciona um frescor limpo, metálico e aquoso. Inspirada no ar puro do topo da montanha Valahnúkur, na Islândia, utiliza um ingrediente sustentável derivado de resíduos de papel Pinus FSC para evocar a sensação de um vento frio extremo.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 5,
-      "confidenceBoost": 0.11000000000000001,
-      "updatedAt": "2026-12-05T16:15:49.200Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T16:17:17.216Z",
       "productCode": "50831"
     }
   ],
@@ -17634,7 +17634,7 @@
     "fileName": "",
     "sheetName": "",
     "count": 0,
-    "updatedAt": "2026-12-05T16:16:11.385Z"
+    "updatedAt": null
   },
-  "updatedAt": "2026-12-05T16:16:11.443Z"
+  "updatedAt": "2026-12-05T16:18:03.491Z"
 }
