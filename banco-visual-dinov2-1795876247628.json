@@ -30857,7 +30857,7 @@
             0.1037326388888889,
             0
           ],
-          "addedAt": "2026-12-05T15:32:51.000Z"
+          "addedAt": "2026-12-05T15:38:04.061Z"
         },
         {
           "embedding": [
@@ -31282,9 +31282,9 @@
       "description": "Uma fragrância da família Fougère Amadeirado que combina o contraste entre o impacto da pimenta preta e a faceta amadeirada da baunilha defumada, resultando em um aroma intenso e cheio de personalidade.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-05T15:38:04.061Z",
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-05T15:38:07.997Z",
       "productCode": "84214"
     },
     {
@@ -32115,7 +32115,7 @@
             0,
             0
           ],
-          "addedAt": "2026-12-05T15:32:39.657Z"
+          "addedAt": "2026-12-05T15:38:05.065Z"
         },
         {
           "embedding": [
@@ -32540,9 +32540,9 @@
       "description": "Fragrância da família olfativa Floriental Gourmand que combina notas de Chocolate, Creme de Leite e Chantilly, com um toque final de Flor de Laranjeira e Damasco. É um perfume doce, divertido e envolvente, ideal para quem gosta de fragrâncias inspiradas na gastronomia.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-05T15:38:05.065Z",
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-05T15:38:06.415Z",
       "productCode": "82689"
     },
     {
@@ -118612,5 +118612,5 @@
     "count": 3975,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T15:38:05.306Z"
+  "updatedAt": "2026-12-05T15:38:08.393Z"
 }
