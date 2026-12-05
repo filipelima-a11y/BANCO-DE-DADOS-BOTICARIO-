@@ -6068,9 +6068,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.006Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:03.526Z",
       "productCode": "94307"
     },
     {
@@ -6497,9 +6497,9 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.015Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:03.583Z",
       "productCode": "94308"
     },
     {
@@ -6925,9 +6925,9 @@
       "description": "Uma fragrância masculina intensa e sensual da família Oriental Especiada. Coffee Man Spicy combina o exclusivo extrato de café arábica com notas picantes de pimenta vermelha e a sofisticação do couro, criando um aroma marcante e sedutor.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.024Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:03.637Z",
       "productCode": "88757"
     },
     {
@@ -7353,9 +7353,9 @@
       "description": "Fragrância clássica masculina da família olfativa Fougère Aromático, que combina o frescor aromático com a força das madeiras. O produto apresentado possui a embalagem redesenhada (lançada em 2023), caracterizada por um acabamento fosco e uma textura que remete a estruturas rochosas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.032Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:03.879Z",
       "productCode": "49765"
     },
     {
@@ -7781,9 +7781,9 @@
       "description": "Fragrância masculina da família olfativa Oriental Especiada, que combina notas quentes de pimenta preta e cardamomo com o calor envolvente do âmbar. Possui uma embalagem robusta com acabamento fosco e texturizado.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.040Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:03.969Z",
       "productCode": "49766"
     },
     {
@@ -8209,9 +8209,9 @@
       "description": "Uma fragrância masculina da família olfativa Amadeirado Especiado que combina o frescor cítrico e especiado com notas de couro e a rusticidade amadeirada do vetiver.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.049Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:04.045Z",
       "productCode": "50418"
     },
     {
@@ -8637,9 +8637,9 @@
       "description": "Uomini Road é uma fragrância masculina da família olfativa Amadeirada Aromática, lançada como uma versão moderna e intensa da linha Uomini. Inspirada pelo espírito de aventura e pela busca por caminhos autênticos, sua composição combina o frescor das especiarias frias, notas cítricas e aromáticas (como cardamomo e lavanda) com a força amadeirada do vetiver. O produto apresenta uma embalagem robusta em tons terrosos com texturas que remetem a estruturas rochosas e estradas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.058Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:04.081Z",
       "productCode": "85303"
     },
     {
@@ -9065,9 +9065,9 @@
       "description": "Quasar Ice é uma fragrância da família olfativa Fougère Aldeídica que proporciona um frescor limpo, metálico e aquoso. Inspirada no ar puro do topo da montanha Valahnúkur, na Islândia, utiliza um ingrediente sustentável derivado de resíduos de papel Pinus FSC para evocar a sensação de um vento frio extremo.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T12:09:18.067Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T12:10:04.116Z",
       "productCode": "50831"
     }
   ],
@@ -36912,5 +36912,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T12:10:03.442Z"
+  "updatedAt": "2026-12-05T12:10:06.010Z"
 }
