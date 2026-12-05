@@ -18009,7 +18009,7 @@
             0,
             0.01953125
           ],
-          "addedAt": "2026-12-05T16:03:57.049Z"
+          "addedAt": "2026-12-05T16:04:40.826Z"
         }
       ],
       "variationCount": 1,
@@ -18019,9 +18019,9 @@
       "description": "Uomini Road é uma fragrância masculina da família olfativa Amadeirada Aromática, lançada como uma versão moderna e intensa da linha Uomini. Inspirada pelo espírito de aventura e pela busca por caminhos autênticos, sua composição combina o frescor das especiarias frias, notas cítricas e aromáticas (como cardamomo e lavanda) com a força amadeirada do vetiver. O produto apresenta uma embalagem robusta em tons terrosos com texturas que remetem a estruturas rochosas e estradas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 4,
-      "confidenceBoost": 0.09000000000000001,
-      "updatedAt": "2026-12-05T16:04:40.826Z",
+      "hits": 5,
+      "confidenceBoost": 0.11000000000000001,
+      "updatedAt": "2026-12-05T16:05:49.702Z",
       "productCode": "85303"
     },
     {
@@ -46715,5 +46715,5 @@
     "count": 1988,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T16:05:48.671Z"
+  "updatedAt": "2026-12-05T16:05:50.557Z"
 }
