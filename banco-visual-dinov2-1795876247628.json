@@ -18915,9 +18915,9 @@
       "description": "GLAMOUR DES COL FEVER 75ml V2",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 1,
-      "confidenceBoost": 0.03,
-      "updatedAt": "2026-12-05T13:39:39.617Z",
+      "hits": 2,
+      "confidenceBoost": 0.05,
+      "updatedAt": "2026-12-05T13:39:51.732Z",
       "productCode": "84224"
     }
   ],
@@ -76034,5 +76034,5 @@
     "count": 1987,
     "updatedAt": "2026-12-05T13:39:34.038Z"
   },
-  "updatedAt": "2026-12-05T13:39:40.078Z"
+  "updatedAt": "2026-12-05T13:39:52.326Z"
 }
