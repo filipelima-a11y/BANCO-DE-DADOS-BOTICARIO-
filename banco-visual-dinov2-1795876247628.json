@@ -15322,7 +15322,7 @@
             0,
             0
           ],
-          "addedAt": "2026-12-05T15:27:23.363Z"
+          "addedAt": "2026-12-05T15:33:45.645Z"
         },
         {
           "embedding": [
@@ -16162,9 +16162,9 @@
       "description": "Fragrância clássica masculina da família olfativa Fougère Aromático, que combina o frescor aromático com a força das madeiras. O produto apresentado possui a embalagem redesenhada (lançada em 2023), caracterizada por um acabamento fosco e uma textura que remete a estruturas rochosas.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 4,
-      "confidenceBoost": 0.09000000000000001,
-      "updatedAt": "2026-12-05T15:33:45.645Z",
+      "hits": 5,
+      "confidenceBoost": 0.11000000000000001,
+      "updatedAt": "2026-12-05T15:34:14.233Z",
       "productCode": "49765"
     },
     {
@@ -18265,7 +18265,7 @@
             0,
             0.001953125
           ],
-          "addedAt": "2026-12-05T15:27:22.534Z"
+          "addedAt": "2026-12-05T15:33:45.916Z"
         },
         {
           "embedding": [
@@ -18690,9 +18690,9 @@
       "description": "Uma fragrância masculina da família olfativa Amadeirado Especiado que combina o frescor cítrico e especiado com notas de couro e a rusticidade amadeirada do vetiver.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-05T15:33:45.916Z",
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-05T15:34:15.509Z",
       "productCode": "50418"
     },
     {
@@ -117782,5 +117782,5 @@
     "count": 3975,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T15:34:13.056Z"
+  "updatedAt": "2026-12-05T15:34:15.916Z"
 }
