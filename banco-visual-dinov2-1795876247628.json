@@ -21636,7 +21636,7 @@
             0.009982638888888888,
             0.0030381944444444445
           ],
-          "addedAt": "2026-12-05T15:28:23.187Z"
+          "addedAt": "2026-12-05T15:35:02.418Z"
         },
         {
           "embedding": [
@@ -22061,9 +22061,9 @@
       "description": "Floratta Gold é uma fragrância feminina clássica da família olfativa Floriental Amadeirada. Sua composição combina notas frutadas de abacaxi e pêssego com um corpo floral sofisticado de orquídea, jasmim e muguet, finalizando com um fundo quente e cremoso de sândalo, musk, âmbar e baunilha. É ideal para mulheres que buscam uma assinatura marcante e elegante.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-05T15:29:39.586Z",
+      "hits": 5,
+      "confidenceBoost": 0.11000000000000001,
+      "updatedAt": "2026-12-05T15:35:03.430Z",
       "productCode": "48315"
     },
     {
@@ -117782,5 +117782,5 @@
     "count": 3975,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T15:34:19.461Z"
+  "updatedAt": "2026-12-05T15:35:03.542Z"
 }
