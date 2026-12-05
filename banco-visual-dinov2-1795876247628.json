@@ -22894,7 +22894,7 @@
             0.036458333333333336,
             0.01171875
           ],
-          "addedAt": "2026-12-05T15:29:08.465Z"
+          "addedAt": "2026-12-05T15:35:07.075Z"
         },
         {
           "embedding": [
@@ -23319,9 +23319,9 @@
       "description": "Uma fragrância clássica da família olfativa Floral Floral que celebra o romantismo e a feminilidade. Sua composição abre com notas frutais de mandarina, cassis e pêssego, evoluindo para um corpo floral delicado com rosa, muguet, ylang-ylang e gardênia, e finalizando com um fundo amadeirado aconchegante de musk, sândalo e cedro.",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 3,
-      "confidenceBoost": 0.07,
-      "updatedAt": "2026-12-05T15:35:07.075Z",
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-05T15:35:10.666Z",
       "productCode": "48313"
     },
     {
@@ -24995,7 +24995,7 @@
             0.006510416666666667,
             0.00043402777777777775
           ],
-          "addedAt": "2026-12-05T15:29:39.665Z"
+          "addedAt": "2026-12-05T15:35:08.416Z"
         },
         {
           "embedding": [
@@ -25420,9 +25420,9 @@
       "description": "FLORATTA DES COL RED BLOSSOM V2 75ml",
       "sources": [],
       "sourceType": "dino_db",
-      "hits": 2,
-      "confidenceBoost": 0.05,
-      "updatedAt": "2026-12-05T15:29:53.789Z",
+      "hits": 4,
+      "confidenceBoost": 0.09000000000000001,
+      "updatedAt": "2026-12-05T15:35:09.554Z",
       "productCode": "58373"
     },
     {
@@ -117782,5 +117782,5 @@
     "count": 3975,
     "updatedAt": "2026-12-01T20:45:41.952Z"
   },
-  "updatedAt": "2026-12-05T15:35:07.308Z"
+  "updatedAt": "2026-12-05T15:35:10.674Z"
 }
