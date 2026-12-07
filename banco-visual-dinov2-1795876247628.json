@@ -780,7 +780,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.682Z"
+          "addedAt": "2026-12-05T16:17:11.168Z"
         }
       ],
       "variationCount": 1,
@@ -819,8 +819,8 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
+      "hits": 3,
+      "confidenceBoost": 0.07,
       "updatedAt": "2026-12-05T16:17:11.168Z",
       "productCode": "82688"
     },
@@ -1604,7 +1604,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.710Z"
+          "addedAt": "2026-12-05T16:17:11.194Z"
         }
       ],
       "variationCount": 1,
@@ -1631,8 +1631,8 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
+      "hits": 3,
+      "confidenceBoost": 0.07,
       "updatedAt": "2026-12-05T16:17:11.194Z",
       "productCode": "84214"
     },
@@ -2416,7 +2416,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.715Z"
+          "addedAt": "2026-12-05T16:17:11.444Z"
         }
       ],
       "variationCount": 1,
@@ -3224,7 +3224,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.720Z"
+          "addedAt": "2026-12-05T16:17:11.760Z"
         }
       ],
       "variationCount": 1,
@@ -4044,7 +4044,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.725Z"
+          "addedAt": "2026-12-05T16:17:12.058Z"
         }
       ],
       "variationCount": 1,
@@ -4864,7 +4864,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.731Z"
+          "addedAt": "2026-12-05T16:17:12.358Z"
         }
       ],
       "variationCount": 1,
@@ -5180,7 +5180,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.739Z"
+          "addedAt": "2026-12-05T16:17:12.642Z"
         }
       ],
       "variationCount": 1,
@@ -6000,7 +6000,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.745Z"
+          "addedAt": "2026-12-05T16:17:12.962Z"
         }
       ],
       "variationCount": 1,
@@ -6828,7 +6828,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.753Z"
+          "addedAt": "2026-12-05T16:17:13.310Z"
         }
       ],
       "variationCount": 1,
@@ -7655,7 +7655,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.761Z"
+          "addedAt": "2026-12-05T16:17:13.610Z"
         }
       ],
       "variationCount": 1,
@@ -76034,5 +76034,5 @@
     "count": 1987,
     "updatedAt": "2026-12-07T17:46:49.126Z"
   },
-  "updatedAt": "2026-12-07T17:51:24.987Z"
+  "updatedAt": "2026-12-07T17:51:45.910Z"
 }
