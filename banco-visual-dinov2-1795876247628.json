@@ -2439,8 +2439,8 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
+      "hits": 3,
+      "confidenceBoost": 0.07,
       "updatedAt": "2026-12-05T16:17:11.444Z",
       "productCode": "84213"
     },
@@ -3259,8 +3259,8 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
+      "hits": 3,
+      "confidenceBoost": 0.07,
       "updatedAt": "2026-12-05T16:17:11.760Z",
       "productCode": "82689"
     },
@@ -8471,7 +8471,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.771Z"
+          "addedAt": "2026-12-05T16:17:13.917Z"
         }
       ],
       "variationCount": 1,
@@ -9271,7 +9271,7 @@
           ],
           "colorProfile": null,
           "thumbDataUrl": "",
-          "addedAt": "2026-12-05T16:16:59.781Z"
+          "addedAt": "2026-12-05T16:17:14.210Z"
         }
       ],
       "variationCount": 1,
@@ -76034,5 +76034,5 @@
     "count": 1987,
     "updatedAt": "2026-12-07T17:46:49.126Z"
   },
-  "updatedAt": "2026-12-07T17:51:45.910Z"
+  "updatedAt": "2026-12-07T17:51:52.450Z"
 }
