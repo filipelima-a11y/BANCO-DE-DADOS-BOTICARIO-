@@ -11737,8 +11737,8 @@
         }
       ],
       "sourceType": "web_ai",
-      "hits": 2,
-      "confidenceBoost": 0.05,
+      "hits": 3,
+      "confidenceBoost": 0.07,
       "updatedAt": "2026-12-05T16:17:15.119Z",
       "productCode": "94307"
     },
@@ -76034,5 +76034,5 @@
     "count": 1987,
     "updatedAt": "2026-12-07T17:46:49.126Z"
   },
-  "updatedAt": "2026-12-07T17:52:26.605Z"
+  "updatedAt": "2026-12-07T17:52:32.154Z"
 }
